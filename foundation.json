@@ -1,0 +1,3398 @@
+[
+ {
+  "id": "letters_numbers",
+  "title_ar": "الحروف والأرقام",
+  "title_en": "Letters & Numbers",
+  "kind": "table",
+  "content": {
+   "intro_ar": "الأبجدية الإنجليزية تتكون من 26 حرفًا، وتُقسم إلى حروف متحركة (A, E, I, O, U) وحروف ساكنة (باقي الحروف).",
+   "letters": [
+    {
+     "en": "A",
+     "ar": "إي"
+    },
+    {
+     "en": "B",
+     "ar": "بي"
+    },
+    {
+     "en": "C",
+     "ar": "سي"
+    },
+    {
+     "en": "D",
+     "ar": "دي"
+    },
+    {
+     "en": "E",
+     "ar": "إي"
+    },
+    {
+     "en": "F",
+     "ar": "إف"
+    },
+    {
+     "en": "G",
+     "ar": "جي"
+    },
+    {
+     "en": "H",
+     "ar": "إتش"
+    },
+    {
+     "en": "I",
+     "ar": "آي"
+    },
+    {
+     "en": "J",
+     "ar": "جيه"
+    },
+    {
+     "en": "K",
+     "ar": "كيه"
+    },
+    {
+     "en": "L",
+     "ar": "إل"
+    },
+    {
+     "en": "M",
+     "ar": "إم"
+    },
+    {
+     "en": "N",
+     "ar": "إن"
+    },
+    {
+     "en": "O",
+     "ar": "أو"
+    },
+    {
+     "en": "P",
+     "ar": "بي"
+    },
+    {
+     "en": "Q",
+     "ar": "كيو"
+    },
+    {
+     "en": "R",
+     "ar": "آر"
+    },
+    {
+     "en": "S",
+     "ar": "إس"
+    },
+    {
+     "en": "T",
+     "ar": "تي"
+    },
+    {
+     "en": "U",
+     "ar": "يو"
+    },
+    {
+     "en": "V",
+     "ar": "في"
+    },
+    {
+     "en": "W",
+     "ar": "دبليو"
+    },
+    {
+     "en": "X",
+     "ar": "إكس"
+    },
+    {
+     "en": "Y",
+     "ar": "واي"
+    },
+    {
+     "en": "Z",
+     "ar": "زد"
+    }
+   ],
+   "numbers": [
+    {
+     "en": "one",
+     "ar": "واحد",
+     "num": 1
+    },
+    {
+     "en": "two",
+     "ar": "اثنان",
+     "num": 2
+    },
+    {
+     "en": "three",
+     "ar": "ثلاثة",
+     "num": 3
+    },
+    {
+     "en": "four",
+     "ar": "أربعة",
+     "num": 4
+    },
+    {
+     "en": "five",
+     "ar": "خمسة",
+     "num": 5
+    },
+    {
+     "en": "six",
+     "ar": "ستة",
+     "num": 6
+    },
+    {
+     "en": "seven",
+     "ar": "سبعة",
+     "num": 7
+    },
+    {
+     "en": "eight",
+     "ar": "ثمانية",
+     "num": 8
+    },
+    {
+     "en": "nine",
+     "ar": "تسعة",
+     "num": 9
+    },
+    {
+     "en": "ten",
+     "ar": "عشرة",
+     "num": 10
+    },
+    {
+     "en": "eleven",
+     "ar": "أحد عشر",
+     "num": 11
+    },
+    {
+     "en": "twelve",
+     "ar": "اثنا عشر",
+     "num": 12
+    },
+    {
+     "en": "thirteen",
+     "ar": "ثلاثة عشر",
+     "num": 13
+    },
+    {
+     "en": "fourteen",
+     "ar": "أربعة عشر",
+     "num": 14
+    },
+    {
+     "en": "fifteen",
+     "ar": "خمسة عشر",
+     "num": 15
+    },
+    {
+     "en": "sixteen",
+     "ar": "ستة عشر",
+     "num": 16
+    },
+    {
+     "en": "seventeen",
+     "ar": "سبعة عشر",
+     "num": 17
+    },
+    {
+     "en": "eighteen",
+     "ar": "ثمانية عشر",
+     "num": 18
+    },
+    {
+     "en": "nineteen",
+     "ar": "تسعة عشر",
+     "num": 19
+    },
+    {
+     "en": "twenty",
+     "ar": "عشرون",
+     "num": 20
+    }
+   ]
+  }
+ },
+ {
+  "id": "compound_letters",
+  "title_ar": "الحروف المركبة",
+  "title_en": "Digraphs",
+  "kind": "table",
+  "content": {
+   "intro_ar": "الحروف المركبة هي حرفان يُنطقان كصوت واحد مختلف عن صوت كل حرف منفردًا.",
+   "rows": [
+    {
+     "pair": "ch",
+     "sound_ar": "تش",
+     "examples": "chair, cheese, teacher"
+    },
+    {
+     "pair": "sh",
+     "sound_ar": "ش",
+     "examples": "she, shop, fish"
+    },
+    {
+     "pair": "th",
+     "sound_ar": "ث / ذ",
+     "examples": "this, think, mother"
+    },
+    {
+     "pair": "ph",
+     "sound_ar": "ف",
+     "examples": "phone, photo, elephant"
+    },
+    {
+     "pair": "wh",
+     "sound_ar": "و / هو",
+     "examples": "what, when, white"
+    },
+    {
+     "pair": "ck",
+     "sound_ar": "ك",
+     "examples": "back, clock, duck"
+    },
+    {
+     "pair": "ng",
+     "sound_ar": "نج (أنفي)",
+     "examples": "king, song, bring"
+    },
+    {
+     "pair": "qu",
+     "sound_ar": "كو",
+     "examples": "queen, quiet, question"
+    }
+   ]
+  }
+ },
+ {
+  "id": "pronouns_intro",
+  "title_ar": "الضمائر — ضمير الفاعل",
+  "title_en": "Subject Pronouns",
+  "kind": "table",
+  "content": {
+   "intro_ar": "ضمير الفاعل يأتي قبل الفعل مباشرة ويدل على من يقوم بالفعل.",
+   "rows": [
+    {
+     "en": "I",
+     "ar": "أنا",
+     "ph": "آي"
+    },
+    {
+     "en": "You",
+     "ar": "أنتَ / أنتِ / أنتم",
+     "ph": "يو"
+    },
+    {
+     "en": "He",
+     "ar": "هو",
+     "ph": "هي"
+    },
+    {
+     "en": "She",
+     "ar": "هي",
+     "ph": "شي"
+    },
+    {
+     "en": "It",
+     "ar": "هو/هي (لغير العاقل)",
+     "ph": "إت"
+    },
+    {
+     "en": "We",
+     "ar": "نحن",
+     "ph": "وي"
+    },
+    {
+     "en": "They",
+     "ar": "هم",
+     "ph": "ذاي"
+    }
+   ]
+  }
+ },
+ {
+  "id": "object_pronoun",
+  "title_ar": "ضمير المفعول به",
+  "title_en": "Object Pronouns",
+  "kind": "table",
+  "content": {
+   "intro_ar": "ضمير المفعول به يأتي بعد الفعل أو بعد حرف الجر، ويدل على من وقع عليه الفعل.",
+   "rows": [
+    {
+     "en": "Me",
+     "ph": "مي",
+     "ar": "ـي / إيّاي",
+     "examples": [
+      {
+       "en": "She called me.",
+       "ph": "شي كولد مي",
+       "ar": "هي اتصلت بي."
+      },
+      {
+       "en": "They invited me.",
+       "ph": "ذاي إنڤايتد مي",
+       "ar": "هم دعوني."
+      }
+     ]
+    },
+    {
+     "en": "You",
+     "ph": "يو",
+     "ar": "ـك / إيّاك",
+     "examples": [
+      {
+       "en": "I love you.",
+       "ph": "آي لوڤ يو",
+       "ar": "أنا أحبك."
+      },
+      {
+       "en": "We are waiting for you.",
+       "ph": "وي آر ويتينغ فور يو",
+       "ar": "نحن ننتظرك."
+      }
+     ]
+    },
+    {
+     "en": "Him",
+     "ph": "هيم",
+     "ar": "ـه / إياه",
+     "examples": [
+      {
+       "en": "I know him.",
+       "ph": "آي نو هيم",
+       "ar": "أنا أعرفه."
+      },
+      {
+       "en": "She gave him a gift.",
+       "ph": "شي قيڤ هيم أ قفت",
+       "ar": "هي أعطته هدية."
+      }
+     ]
+    },
+    {
+     "en": "Her",
+     "ph": "هير",
+     "ar": "ـها / إياها",
+     "examples": [
+      {
+       "en": "We met her yesterday.",
+       "ph": "وي ميت هير يسترداي",
+       "ar": "نحن قابلناها البارحة."
+      },
+      {
+       "en": "I called her.",
+       "ph": "آي كولد هير",
+       "ar": "أنا اتصلت بها."
+      }
+     ]
+    },
+    {
+     "en": "It",
+     "ph": "إت",
+     "ar": "ـه (لغير العاقل)",
+     "examples": [
+      {
+       "en": "I fixed it.",
+       "ph": "آي فيكست إت",
+       "ar": "أنا أصلحته."
+      },
+      {
+       "en": "Do you see it?",
+       "ph": "دو يو سي إت",
+       "ar": "هل تراه؟"
+      }
+     ]
+    },
+    {
+     "en": "Us",
+     "ph": "أس",
+     "ar": "ـنا / إيانا",
+     "examples": [
+      {
+       "en": "They helped us.",
+       "ph": "ذاي هيلبد أس",
+       "ar": "هم ساعدونا."
+      },
+      {
+       "en": "Can you join us?",
+       "ph": "كان يو جوين أس",
+       "ar": "هل تستطيع الانضمام لنا؟"
+      }
+     ]
+    },
+    {
+     "en": "Them",
+     "ph": "ذم",
+     "ar": "ـهم / إياهم",
+     "examples": [
+      {
+       "en": "We visited them.",
+       "ph": "وي ڤيزيتد ذم",
+       "ar": "نحن زرناهم."
+      },
+      {
+       "en": "He is talking to them.",
+       "ph": "هي إز توكينغ تو ذم",
+       "ar": "هو يتحدث معهم."
+      }
+     ]
+    }
+   ],
+   "rules_ar": [
+    "يأتي بعد الفعل مباشرة: She loves him (هي تحبه).",
+    "يأتي بعد حرف الجر: This gift is for her (هذه الهدية لها).",
+    "لا يُستخدم كفاعل للجملة أبدًا."
+   ],
+   "signal_ar": "تعرف إنك تحتاج ضمير مفعول به إذا الكلمة جاية بعد فعل (مثل: love, see, help, meet) أو بعد حرف جر (مثل: to, for, with, about).",
+   "signal_examples": [
+    {
+     "en": "She likes me.",
+     "ph": "شي اليكس مي",
+     "ar": "هي تحبني."
+    },
+    {
+     "en": "He spoke to her.",
+     "ph": "هي سبوك تو هير",
+     "ar": "هو تحدث إليها."
+    },
+    {
+     "en": "They bought it.",
+     "ph": "ذاي بوت إت",
+     "ar": "هم اشتروه."
+    },
+    {
+     "en": "We played with them.",
+     "ph": "وي بلايد ويذ ذم",
+     "ar": "نحن لعبنا معهم."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "She loves I.",
+     "right": "She loves me."
+    },
+    {
+     "wrong": "They called we.",
+     "right": "They called us."
+    }
+   ]
+  }
+ },
+ {
+  "id": "possessive_pronoun",
+  "title_ar": "ضمائر الملكية",
+  "title_en": "Possessives",
+  "kind": "table",
+  "content": {
+   "intro_ar": "هناك نوعان من ضمائر الملكية في الإنجليزية: صفة ملكية (تسبق الاسم) وضمير ملكية (يحل محل الاسم).",
+   "rows": [
+    {
+     "subject": "I",
+     "adjective": "my",
+     "pronoun": "mine",
+     "ar": "ـي / ملكي"
+    },
+    {
+     "subject": "You",
+     "adjective": "your",
+     "pronoun": "yours",
+     "ar": "ـك / ملكك"
+    },
+    {
+     "subject": "He",
+     "adjective": "his",
+     "pronoun": "his",
+     "ar": "ـه / ملكه"
+    },
+    {
+     "subject": "She",
+     "adjective": "her",
+     "pronoun": "hers",
+     "ar": "ـها / ملكها"
+    },
+    {
+     "subject": "It",
+     "adjective": "its",
+     "pronoun": "-",
+     "ar": "ـه"
+    },
+    {
+     "subject": "We",
+     "adjective": "our",
+     "pronoun": "ours",
+     "ar": "ـنا / ملكنا"
+    },
+    {
+     "subject": "They",
+     "adjective": "their",
+     "pronoun": "theirs",
+     "ar": "ـهم / ملكهم"
+    }
+   ],
+   "summary_ar": "الصفة الملكية (my, your...) تأتي قبل الاسم مباشرة: This is my book. أما ضمير الملكية (mine, yours...) فيحل محل الاسم كاملاً: This book is mine.",
+   "adjective_examples": [
+    {
+     "en": "My car is new.",
+     "ph": "ماي كار إز نيو",
+     "ar": "سيارتي جديدة."
+    },
+    {
+     "en": "Your phone is on the table.",
+     "ph": "يور فون إز أون ذا تيبل",
+     "ar": "هاتفك على الطاولة."
+    },
+    {
+     "en": "His book is interesting.",
+     "ph": "هيز بوك إز إنترستينغ",
+     "ar": "كتابه مثير للاهتمام."
+    },
+    {
+     "en": "Her bag is black.",
+     "ph": "هير باغ إز بلاك",
+     "ar": "حقيبتها سوداء."
+    },
+    {
+     "en": "Its color is nice.",
+     "ph": "إتس كلر إز نايس",
+     "ar": "لونه جميل (لغير العاقل)."
+    },
+    {
+     "en": "Our house is big.",
+     "ph": "آور هاوس إز بيغ",
+     "ar": "منزلنا كبير."
+    }
+   ],
+   "pronoun_examples": [
+    {
+     "en": "This car is mine.",
+     "ph": "ذِس كار إز ماين",
+     "ar": "هذه السيارة لي."
+    },
+    {
+     "en": "The phone is yours.",
+     "ph": "ذا فون إز يورز",
+     "ar": "الهاتف لك."
+    },
+    {
+     "en": "The book is his.",
+     "ph": "ذا بوك إز هيز",
+     "ar": "الكتاب له."
+    },
+    {
+     "en": "The bag is hers.",
+     "ph": "ذا باغ إز هيرز",
+     "ar": "الحقيبة لها."
+    },
+    {
+     "en": "The house is ours.",
+     "ph": "ذا هاوس إز آورز",
+     "ar": "المنزل لنا."
+    },
+    {
+     "en": "The dog is theirs.",
+     "ph": "ذا دوغ إز ذيرز",
+     "ar": "الكلب لهم."
+    }
+   ],
+   "notes_ar": [
+    "صفات الملكية (my, your...) تُستخدم قبل الاسم مباشرة: This is my book — هذا كتابي.",
+    "ضمائر الملكية المستقلة (mine, yours...) تُستخدم بدون اسم بعدها: This book is mine — هذا الكتاب لي.",
+    "نادرًا ما تُستخدم \"its\" كضمير ملكية مستقل؛ غالبًا تُستخدم كصفة ملكية مع الحيوانات أو الأشياء: Its tail is long — ذيله طويل.",
+    "الخلاصة: إذا بعدها اسم = صفة ملكية (my, your, his)، وإذا جاية لحالها = ضمير ملكية مستقل (mine, yours, his)."
+   ]
+  }
+ },
+ {
+  "id": "sentence_formation",
+  "title_ar": "تكوين الجملة",
+  "title_en": "Sentence Formation",
+  "kind": "text",
+  "content": {
+   "examples": [
+    {
+     "en": "I eat lunch.",
+     "ph": "آي إيت لنتش",
+     "ar": "أنا آكل الغداء."
+    },
+    {
+     "en": "She reads a book every night.",
+     "ph": "شي ريدز أ بوك إڤري نايت",
+     "ar": "هي تقرأ كتابًا كل ليلة."
+    },
+    {
+     "en": "We play football in the park.",
+     "ph": "وي پلاي فوتبول إن ذا پارك",
+     "ar": "نحن نلعب كرة القدم في الحديقة."
+    },
+    {
+     "en": "Ali is watching TV now.",
+     "ph": "علي إز واتشينغ تي ڤي ناو",
+     "ar": "علي يشاهد التلفاز الآن."
+    },
+    {
+     "en": "They called me yesterday.",
+     "ph": "ذاي كولد مي يسترداي",
+     "ar": "هم اتصلوا بي أمس."
+    }
+   ],
+   "question_ar": "لتكوين سؤال: Do / Does / Did + الفاعل + الفعل الأصلي؟",
+   "negation_ar": "للنفي: الفاعل + Do not (don't) أو Does not (doesn't) + الفعل الأصلي.",
+   "parts_ar": [
+    {
+     "part_ar": "الفاعل (Subject)",
+     "desc_ar": "الشخص أو الشيء اللي يسوي الفعل",
+     "samples": "I, You, He, She, They, We, It, Ali, My brother"
+    },
+    {
+     "part_ar": "الفعل (Verb)",
+     "desc_ar": "الحدث أو العمل اللي يسويه الفاعل",
+     "samples": "eat, go, play, read, see, write"
+    },
+    {
+     "part_ar": "المفعول به (Object)",
+     "desc_ar": "الشخص أو الشيء اللي وقع عليه الفعل",
+     "samples": "him, her, the book, the car, them, us"
+    },
+    {
+     "part_ar": "باقي الجملة (Rest)",
+     "desc_ar": "ظرف زمان أو مكان أو تفاصيل إضافية",
+     "samples": "yesterday, now, at night, at home, in the park"
+    }
+   ],
+   "s_rule_ar": "ملاحظة مهمة: إذا معك he / she / it في المضارع البسيط، لازم تضيف s للفعل.",
+   "s_rule_examples": [
+    {
+     "en": "He plays football.",
+     "ph": "هي پليز فوتبول",
+     "ar": "هو يلعب كرة القدم."
+    },
+    {
+     "en": "She eats breakfast.",
+     "ph": "شي إيتس بريكفاست",
+     "ar": "هي تأكل الفطور."
+    }
+   ],
+   "question_examples": [
+    {
+     "en": "Do you play football?",
+     "ph": "دو يو پلاي فوتبول",
+     "ar": "هل تلعب كرة القدم؟"
+    },
+    {
+     "en": "Does he eat fish?",
+     "ph": "داز هي إيت فيش",
+     "ar": "هل هو يأكل السمك؟"
+    },
+    {
+     "en": "Did they call you?",
+     "ph": "ديد ذاي كول يو",
+     "ar": "هل اتصلوا بك؟"
+    }
+   ],
+   "negation_examples": [
+    {
+     "en": "I don't play tennis.",
+     "ph": "آي دونت پلاي تينس",
+     "ar": "أنا لا ألعب التنس."
+    },
+    {
+     "en": "He doesn't like coffee.",
+     "ph": "هي دازنت لايك كوفي",
+     "ar": "هو لا يحب القهوة."
+    }
+   ],
+   "summary_ar": [
+    "جملة عادية = فاعل + فعل + مفعول + مكان/زمان",
+    "سؤال = Do/Does + فاعل + فعل + باقي الجملة؟",
+    "نفي = فاعل + don't/doesn't + فعل + باقي الجملة"
+   ],
+   "rule_ar": "القاعدة الأساسية لترتيب الجملة: Subject + Verb + Object + (Rest of the sentence) — فاعل + فعل + مفعول به + بقية التفاصيل."
+  }
+ },
+ {
+  "id": "verbs",
+  "title_ar": "الأفعال",
+  "title_en": "Verbs",
+  "kind": "text",
+  "content": {
+   "types": [
+    {
+     "type_ar": "فعل الحدث (Action Verb)",
+     "desc_ar": "يدل على فعل يقوم به الفاعل",
+     "examples": "run, eat, write, play"
+    },
+    {
+     "type_ar": "فعل الحالة (State/Stative Verb)",
+     "desc_ar": "يدل على حالة أو شعور وليس حركة",
+     "examples": "know, believe, love, want"
+    },
+    {
+     "type_ar": "الفعل المساعد (Helping/Auxiliary Verb)",
+     "desc_ar": "يساعد الفعل الأساسي في تكوين الزمن أو السؤال أو النفي",
+     "examples": "am, is, are, do, have, will"
+    },
+    {
+     "type_ar": "الفعل المساعد (Helping/Auxiliary Verb)",
+     "desc_ar": "يجي مع فعل آخر ليساعده في تكوين زمن أو سؤال أو نفي",
+     "examples": "am / is / are, do / does / did, will / would / can / could"
+    }
+   ],
+   "forms_ar": "كل فعل في الإنجليزي له 3 أشكال رئيسية: الشكل الأساسي (Base form)، الماضي (Past)، والتصريف الثالث (Past Participle). مثال: go — went — gone.",
+   "type_examples": [
+    {
+     "en": "I drive to work.",
+     "ph": "آي درايف تو وورك",
+     "ar": "أنا أقود إلى العمل."
+    },
+    {
+     "en": "She knows the answer.",
+     "ph": "شي نوز ذا آنسر",
+     "ar": "هي تعرف الجواب."
+    },
+    {
+     "en": "I am eating.",
+     "ph": "آي آم إيتينغ",
+     "ar": "أنا آكل الآن."
+    }
+   ],
+   "regular_examples": [
+    {
+     "base": "play",
+     "past": "played",
+     "pp": "played",
+     "ar": "يلعب"
+    },
+    {
+     "base": "watch",
+     "past": "watched",
+     "pp": "watched",
+     "ar": "يشاهد"
+    },
+    {
+     "base": "call",
+     "past": "called",
+     "pp": "called",
+     "ar": "يتصل"
+    }
+   ],
+   "irregular_examples": [
+    {
+     "base": "go",
+     "past": "went",
+     "pp": "gone",
+     "ar": "يذهب"
+    },
+    {
+     "base": "eat",
+     "past": "ate",
+     "pp": "eaten",
+     "ar": "يأكل"
+    },
+    {
+     "base": "take",
+     "past": "took",
+     "pp": "taken",
+     "ar": "يأخذ"
+    }
+   ]
+  }
+ },
+ {
+  "id": "aux_verb",
+  "title_ar": "الفعل المساعد والأفعال الناقصة",
+  "title_en": "Auxiliary & Modal Verbs",
+  "kind": "table",
+  "content": {
+   "auxiliary_ar": "أفعال Be / Have / Do هي الأفعال المساعدة الأساسية وتُستخدم لتكوين الأزمنة والأسئلة والنفي.",
+   "modals": [
+    {
+     "en": "Can",
+     "ar": "يستطيع (قدرة/إذن)"
+    },
+    {
+     "en": "Could",
+     "ar": "كان يستطيع / طلب مهذب"
+    },
+    {
+     "en": "Will",
+     "ar": "سوف (مستقبل/وعد)"
+    },
+    {
+     "en": "Would",
+     "ar": "سوف (في الماضي) / طلب مهذب"
+    },
+    {
+     "en": "Shall",
+     "ar": "سوف / اقتراح"
+    },
+    {
+     "en": "Should",
+     "ar": "ينبغي (نصيحة)"
+    },
+    {
+     "en": "May",
+     "ar": "ربما / إذن"
+    },
+    {
+     "en": "Might",
+     "ar": "ربما (احتمال أضعف)"
+    },
+    {
+     "en": "Must",
+     "ar": "يجب (إلزام)"
+    }
+   ],
+   "primary": [
+    {
+     "en": "Be (am / is / are / was / were)",
+     "usage_ar": "يُستخدم لتكوين الأزمنة المستمرة والمبني للمجهول",
+     "examples": [
+      {
+       "en": "I am playing football.",
+       "ph": "آي آم پلايينغ فوتبول",
+       "ar": "أنا ألعب كرة القدم (am تساعد playing)."
+      },
+      {
+       "en": "The car is washed.",
+       "ph": "ذا كار إز واشد",
+       "ar": "السيارة تم غسلها (مبني للمجهول)."
+      }
+     ]
+    },
+    {
+     "en": "Have (have / has / had)",
+     "usage_ar": "يُستخدم لتكوين الأزمنة التامة",
+     "examples": [
+      {
+       "en": "I have finished my homework.",
+       "ph": "آي هاف فينيشت ماي هوموورك",
+       "ar": "أنا أنهيت واجبي."
+      },
+      {
+       "en": "She has gone home.",
+       "ph": "شي هاز قون هوم",
+       "ar": "هي ذهبت إلى البيت."
+      }
+     ]
+    },
+    {
+     "en": "Do (do / does / did)",
+     "usage_ar": "يُستخدم لتكوين السؤال والنفي في المضارع والماضي البسيط",
+     "examples": [
+      {
+       "en": "Do you like pizza?",
+       "ph": "دو يو لايك بيتزا",
+       "ar": "هل تحب البيتزا؟"
+      },
+      {
+       "en": "She does not play tennis.",
+       "ph": "شي داز نوت پلاي تينس",
+       "ar": "هي لا تلعب التنس."
+      },
+      {
+       "en": "Did you see him?",
+       "ph": "ديد يو سي هيم",
+       "ar": "هل رأيته؟"
+      }
+     ]
+    }
+   ],
+   "modal_examples": [
+    {
+     "en": "I can swim.",
+     "ph": "آي كان سويم",
+     "ar": "أنا أستطيع السباحة."
+    },
+    {
+     "en": "He will come tomorrow.",
+     "ph": "هي ويل كم تومورو",
+     "ar": "هو سيأتي غدًا."
+    },
+    {
+     "en": "You should study.",
+     "ph": "يو شود ستدي",
+     "ar": "يجب عليك أن تذاكر."
+    },
+    {
+     "en": "It might rain.",
+     "ph": "إت مايت رين",
+     "ar": "قد تمطر."
+    }
+   ]
+  }
+ },
+ {
+  "id": "prepositions",
+  "title_ar": "حروف الجر",
+  "title_en": "Prepositions",
+  "kind": "table",
+  "content": {
+   "groups": [
+    {
+     "title_ar": "المكان (Place)",
+     "rows": [
+      {
+       "en": "in",
+       "ar": "في (داخل)"
+      },
+      {
+       "en": "on",
+       "ar": "على (فوق السطح)"
+      },
+      {
+       "en": "at",
+       "ar": "عند / في (نقطة محددة)"
+      },
+      {
+       "en": "under",
+       "ar": "تحت"
+      },
+      {
+       "en": "above",
+       "ar": "فوق"
+      },
+      {
+       "en": "below",
+       "ar": "أسفل"
+      },
+      {
+       "en": "between",
+       "ar": "بين (شيئين)"
+      },
+      {
+       "en": "among",
+       "ar": "بين (مجموعة)"
+      },
+      {
+       "en": "behind",
+       "ar": "خلف"
+      },
+      {
+       "en": "in front of",
+       "ar": "أمام"
+      },
+      {
+       "en": "next to",
+       "ar": "بجانب"
+      }
+     ]
+    },
+    {
+     "title_ar": "الزمن (Time)",
+     "rows": [
+      {
+       "en": "in",
+       "ar": "في (شهر/سنة/فترة طويلة)"
+      },
+      {
+       "en": "on",
+       "ar": "في (يوم/تاريخ)"
+      },
+      {
+       "en": "at",
+       "ar": "في (وقت محدد)"
+      },
+      {
+       "en": "before",
+       "ar": "قبل"
+      },
+      {
+       "en": "after",
+       "ar": "بعد"
+      },
+      {
+       "en": "during",
+       "ar": "خلال"
+      },
+      {
+       "en": "since",
+       "ar": "منذ"
+      },
+      {
+       "en": "for",
+       "ar": "لمدة"
+      }
+     ]
+    },
+    {
+     "title_ar": "الحركة (Movement)",
+     "rows": [
+      {
+       "en": "to",
+       "ar": "إلى"
+      },
+      {
+       "en": "from",
+       "ar": "من"
+      },
+      {
+       "en": "into",
+       "ar": "إلى داخل"
+      },
+      {
+       "en": "out of",
+       "ar": "إلى خارج"
+      },
+      {
+       "en": "through",
+       "ar": "عبر / خلال"
+      },
+      {
+       "en": "across",
+       "ar": "عبر / باتجاه الجهة الأخرى"
+      },
+      {
+       "en": "towards",
+       "ar": "باتجاه"
+      }
+     ]
+    },
+    {
+     "title_ar": "السبب والعموم (Cause/General)",
+     "rows": [
+      {
+       "en": "because of",
+       "ar": "بسبب"
+      },
+      {
+       "en": "about",
+       "ar": "حول / عن"
+      },
+      {
+       "en": "with",
+       "ar": "مع"
+      },
+      {
+       "en": "without",
+       "ar": "بدون"
+      },
+      {
+       "en": "by",
+       "ar": "بواسطة"
+      }
+     ]
+    }
+   ],
+   "example_groups": [
+    {
+     "title_ar": "حروف الجر للمكان (Place)",
+     "items": [
+      {
+       "en": "in",
+       "ar": "داخل",
+       "example_en": "The book is in the bag.",
+       "example_ph": "ذا بوك إز إن ذا باغ",
+       "example_ar": "الكتاب داخل الحقيبة."
+      },
+      {
+       "en": "on",
+       "ar": "على",
+       "example_en": "The pen is on the table.",
+       "example_ph": "ذا پين إز أون ذا تيبل",
+       "example_ar": "القلم على الطاولة."
+      },
+      {
+       "en": "under",
+       "ar": "تحت",
+       "example_en": "The cat is under the chair.",
+       "example_ph": "ذا كات إز أندر ذا تشير",
+       "example_ar": "القطة تحت الكرسي."
+      },
+      {
+       "en": "next to",
+       "ar": "بجانب",
+       "example_en": "The bank is next to the supermarket.",
+       "example_ph": "ذا بانك إز نكست تو ذا سوبرماركت",
+       "example_ar": "البنك بجانب السوبر ماركت."
+      },
+      {
+       "en": "between",
+       "ar": "بين",
+       "example_en": "The car is between the two houses.",
+       "example_ph": "ذا كار إز بتوين ذا تو هاوزز",
+       "example_ar": "السيارة بين المنزلين."
+      }
+     ]
+    },
+    {
+     "title_ar": "حروف الجر للزمان (Time)",
+     "items": [
+      {
+       "en": "at",
+       "ar": "في (وقت محدد)",
+       "example_en": "I sleep at 10 pm.",
+       "example_ph": "آي سليب آت تن پي إم",
+       "example_ar": "أنا أنام في الساعة 10."
+      },
+      {
+       "en": "on",
+       "ar": "في (يوم/تاريخ)",
+       "example_en": "I was born on Monday.",
+       "example_ph": "آي واز بورن أون مَنداي",
+       "example_ar": "أنا وُلدت يوم الاثنين."
+      },
+      {
+       "en": "in",
+       "ar": "في (فترة زمنية)",
+       "example_en": "I will travel in July.",
+       "example_ph": "آي ويل ترافل إن جولاي",
+       "example_ar": "سأسافر في يوليو."
+      }
+     ]
+    },
+    {
+     "title_ar": "حروف الجر للاتجاه والحركة (Movement)",
+     "items": [
+      {
+       "en": "to",
+       "ar": "إلى",
+       "example_en": "I go to school.",
+       "example_ph": "آي قو تو سكول",
+       "example_ar": "أنا أذهب إلى المدرسة."
+      },
+      {
+       "en": "into",
+       "ar": "إلى داخل",
+       "example_en": "He went into the room.",
+       "example_ph": "هي وينت إنتو ذا روم",
+       "example_ar": "هو ذهب إلى داخل الغرفة."
+      },
+      {
+       "en": "onto",
+       "ar": "إلى فوق",
+       "example_en": "The cat jumped onto the table.",
+       "example_ph": "ذا كات جامبد أونتو ذا تيبل",
+       "example_ar": "القطة قفزت إلى فوق الطاولة."
+      }
+     ]
+    },
+    {
+     "title_ar": "حروف الجر السببية والعامة (Cause/General)",
+     "items": [
+      {
+       "en": "for",
+       "ar": "لأجل",
+       "example_en": "This gift is for you.",
+       "example_ph": "ذِس قفت إز فور يو",
+       "example_ar": "هذه الهدية لأجلك."
+      },
+      {
+       "en": "because of",
+       "ar": "بسبب",
+       "example_en": "The match was canceled because of the rain.",
+       "example_ph": "ذا ماتش واز كانسلد بيكوز أوف ذا رين",
+       "example_ar": "المباراة أُلغيت بسبب المطر."
+      },
+      {
+       "en": "with",
+       "ar": "مع",
+       "example_en": "I went with my friend.",
+       "example_ph": "آي وينت ويذ ماي فريند",
+       "example_ar": "ذهبت مع صديقي."
+      },
+      {
+       "en": "about",
+       "ar": "عن",
+       "example_en": "We talked about the project.",
+       "example_ph": "وي توكد أباوت ذا بروجكت",
+       "example_ar": "تحدثنا عن المشروع."
+      },
+      {
+       "en": "of",
+       "ar": "من / لـ",
+       "example_en": "The leg of the chair is broken.",
+       "example_ph": "ذا ليغ أوف ذا تشير إز بروكن",
+       "example_ar": "رجل الكرسي مكسورة."
+      }
+     ]
+    }
+   ],
+   "note_ar": "بعض حروف الجر تتغير مع المعنى حسب السياق، مثال: in تُستخدم في المكان أو الزمان، و on تُستخدم على السطح أو في اليوم."
+  }
+ },
+ {
+  "id": "question_words",
+  "title_ar": "أدوات السؤال",
+  "title_en": "Question Words",
+  "kind": "table",
+  "content": {
+   "rows": [
+    {
+     "en": "What",
+     "ar": "ما / ماذا"
+    },
+    {
+     "en": "Who",
+     "ar": "من"
+    },
+    {
+     "en": "Where",
+     "ar": "أين"
+    },
+    {
+     "en": "When",
+     "ar": "متى"
+    },
+    {
+     "en": "Which",
+     "ar": "أي (من اختيارات محددة)"
+    },
+    {
+     "en": "Whose",
+     "ar": "لمن / ملك من"
+    },
+    {
+     "en": "Why",
+     "ar": "لماذا"
+    },
+    {
+     "en": "How",
+     "ar": "كيف"
+    }
+   ],
+   "items": [
+    {
+     "en": "What",
+     "ar": "ماذا / ما / ما هو",
+     "usage_ar": "تُستخدم للسؤال عن شيء أو عن تعريف",
+     "examples": [
+      {
+       "en": "What is your name?",
+       "ph": "وات إز يور نيم",
+       "ar": "ما اسمك؟"
+      },
+      {
+       "en": "What are you doing?",
+       "ph": "وات آر يو دوينغ",
+       "ar": "ماذا تفعل؟"
+      }
+     ]
+    },
+    {
+     "en": "Who",
+     "ar": "من؟",
+     "usage_ar": "تُستخدم للسؤال عن شخص",
+     "examples": [
+      {
+       "en": "Who is he?",
+       "ph": "هو إز هي",
+       "ar": "من هو؟"
+      },
+      {
+       "en": "Who called you?",
+       "ph": "هو كولد يو",
+       "ar": "من اتصل بك؟"
+      }
+     ]
+    },
+    {
+     "en": "Where",
+     "ar": "أين؟",
+     "usage_ar": "تُستخدم للسؤال عن المكان",
+     "examples": [
+      {
+       "en": "Where do you live?",
+       "ph": "وير دو يو ليڤ",
+       "ar": "أين تسكن؟"
+      },
+      {
+       "en": "Where is the car?",
+       "ph": "وير إز ذا كار",
+       "ar": "أين السيارة؟"
+      }
+     ]
+    },
+    {
+     "en": "When",
+     "ar": "متى؟",
+     "usage_ar": "تُستخدم للسؤال عن الوقت أو الزمان",
+     "examples": [
+      {
+       "en": "When is your birthday?",
+       "ph": "وين إز يور بيرثداي",
+       "ar": "متى عيد ميلادك؟"
+      },
+      {
+       "en": "When did you arrive?",
+       "ph": "وين ديد يو أرايڤ",
+       "ar": "متى وصلت؟"
+      }
+     ]
+    },
+    {
+     "en": "Which",
+     "ar": "أي؟ (للاختيار)",
+     "usage_ar": "تُستخدم للسؤال لما يكون فيه خيارات",
+     "examples": [
+      {
+       "en": "Which color do you like?",
+       "ph": "ويتش كلر دو يو لايك",
+       "ar": "أي لون تحب؟"
+      },
+      {
+       "en": "Which is better?",
+       "ph": "ويتش إز بتر",
+       "ar": "أيهم أفضل؟"
+      }
+     ]
+    },
+    {
+     "en": "Whose",
+     "ar": "لمن؟ (للملكية)",
+     "usage_ar": "تُستخدم للسؤال عن الملكية",
+     "examples": [
+      {
+       "en": "Whose book is this?",
+       "ph": "هوز بوك إز ذِس",
+       "ar": "لمن هذا الكتاب؟"
+      },
+      {
+       "en": "Whose phone is ringing?",
+       "ph": "هوز فون إز رينغينغ",
+       "ar": "لمن هذا الهاتف يرن؟"
+      }
+     ]
+    },
+    {
+     "en": "Why",
+     "ar": "لماذا؟",
+     "usage_ar": "تُستخدم للسؤال عن السبب",
+     "examples": [
+      {
+       "en": "Why are you late?",
+       "ph": "واي آر يو ليت",
+       "ar": "لماذا أنت متأخر؟"
+      },
+      {
+       "en": "Why did she leave?",
+       "ph": "واي ديد شي ليف",
+       "ar": "لماذا رحلت؟"
+      }
+     ]
+    },
+    {
+     "en": "How",
+     "ar": "كيف؟",
+     "usage_ar": "تُستخدم للسؤال عن الطريقة أو الكيفية",
+     "examples": [
+      {
+       "en": "How are you?",
+       "ph": "هاو آر يو",
+       "ar": "كيف حالك؟"
+      },
+      {
+       "en": "How do you cook this?",
+       "ph": "هاو دو يو كوك ذِس",
+       "ar": "كيف تطبخ هذا؟"
+      }
+     ]
+    }
+   ],
+   "order_ar": "أدوات السؤال تأتي في أول الجملة، بعدها يأتي الفعل المساعد أو الفعل مباشرة، ثم الفاعل وباقي الجملة. مثال: Why did you come late? — لماذا أتيت متأخرًا؟"
+  }
+ },
+ {
+  "id": "tense_formation",
+  "title_ar": "الأزمنة",
+  "title_en": "Tense Formation",
+  "kind": "tenses",
+  "content": {
+   "present": [
+    {
+     "name_en": "Present Simple",
+     "name_ar": "المضارع البسيط",
+     "form": "Subject + verb (s/es مع he/she/it)",
+     "usage_ar": "العادات، الحقائق، الجداول",
+     "examples": [
+      {
+       "en": "I play football.",
+       "ph": "آي پلاي فوتبول",
+       "ar": "أنا ألعب كرة القدم."
+      },
+      {
+       "en": "The sun rises in the east.",
+       "ph": "ذا صن رايزز إن ذا إيست",
+       "ar": "الشمس تشرق من الشرق."
+      }
+     ]
+    },
+    {
+     "name_en": "Present Continuous",
+     "name_ar": "المضارع المستمر",
+     "form": "am/is/are + فعل+ing",
+     "usage_ar": "شيء يصير الآن، أو خطط قريبة",
+     "examples": [
+      {
+       "en": "I am studying now.",
+       "ph": "آي آم ستديينغ ناو",
+       "ar": "أنا أدرس الآن."
+      },
+      {
+       "en": "They are playing outside.",
+       "ph": "ذاي آر بلايينغ آوتسايد",
+       "ar": "هم يلعبون بالخارج."
+      }
+     ]
+    },
+    {
+     "name_en": "Present Perfect",
+     "name_ar": "المضارع التام",
+     "form": "have/has + التصريف الثالث",
+     "usage_ar": "شيء صار في الماضي وله علاقة بالحاضر",
+     "examples": [
+      {
+       "en": "I have finished my homework.",
+       "ph": "آي هاف فينيشد ماي هوموورك",
+       "ar": "أنهيت واجبي."
+      },
+      {
+       "en": "He has gone to the market.",
+       "ph": "هي هاز قون تو ذا ماركت",
+       "ar": "ذهب إلى السوق."
+      }
+     ]
+    },
+    {
+     "name_en": "Present Perfect Continuous",
+     "name_ar": "المضارع التام المستمر",
+     "form": "have/has been + فعل+ing",
+     "usage_ar": "شيء بدأ في الماضي ولسا مستمر",
+     "examples": [
+      {
+       "en": "I have been working since morning.",
+       "ph": "آي هاف بين ووركينغ سينس مورنينغ",
+       "ar": "أنا أعمل من الصباح."
+      },
+      {
+       "en": "She has been studying all day.",
+       "ph": "شي هاز بين ستديينغ أول داي",
+       "ar": "هي تذاكر طوال اليوم."
+      }
+     ]
+    }
+   ],
+   "past": [
+    {
+     "name_en": "Past Simple",
+     "name_ar": "الماضي البسيط",
+     "form": "فعل بالتصريف الثاني",
+     "usage_ar": "شيء صار وانتهى",
+     "examples": [
+      {
+       "en": "I visited my friend yesterday.",
+       "ph": "آي ڤيزتد ماي فريند يسترداي",
+       "ar": "زرت صديقي أمس."
+      },
+      {
+       "en": "He played football.",
+       "ph": "هي پلايد فوتبول",
+       "ar": "هو لعب كرة القدم."
+      }
+     ]
+    },
+    {
+     "name_en": "Past Continuous",
+     "name_ar": "الماضي المستمر",
+     "form": "was/were + فعل+ing",
+     "usage_ar": "شيء كان يصير في الماضي",
+     "examples": [
+      {
+       "en": "I was sleeping at 10 PM.",
+       "ph": "آي واز سليبينغ آت تن پي إم",
+       "ar": "كنت نائمًا الساعة 10."
+      },
+      {
+       "en": "They were watching TV.",
+       "ph": "ذاي وير واتشينغ تي ڤي",
+       "ar": "كانوا يشاهدون التلفزيون."
+      }
+     ]
+    },
+    {
+     "name_en": "Past Perfect",
+     "name_ar": "الماضي التام",
+     "form": "had + التصريف الثالث",
+     "usage_ar": "حدث صار قبل حدث ثاني في الماضي",
+     "examples": [
+      {
+       "en": "I had finished before he arrived.",
+       "ph": "آي هاد فينيشد بيفور هي أرايڤد",
+       "ar": "أنهيت قبل أن يصل."
+      },
+      {
+       "en": "She had gone when I came.",
+       "ph": "شي هاد قون وين آي كيم",
+       "ar": "كانت قد ذهبت عندما أتيت."
+      }
+     ]
+    },
+    {
+     "name_en": "Past Perfect Continuous",
+     "name_ar": "الماضي التام المستمر",
+     "form": "had been + فعل+ing",
+     "usage_ar": "شيء استمر لفترة في الماضي قبل ما ينتهي",
+     "examples": [
+      {
+       "en": "I had been working for two hours before I took a break.",
+       "ph": "",
+       "ar": "كنت أعمل لساعتين قبل ما آخذ راحة."
+      }
+     ]
+    }
+   ],
+   "future": [
+    {
+     "name_en": "Future Simple",
+     "name_ar": "المستقبل البسيط",
+     "form": "will + فعل",
+     "usage_ar": "شيء سيصير في المستقبل",
+     "examples": [
+      {
+       "en": "I will travel tomorrow.",
+       "ph": "آي ويل ترافل تومورو",
+       "ar": "سأسافر غدًا."
+      },
+      {
+       "en": "She will call you.",
+       "ph": "شي ويل كول يو",
+       "ar": "ستتصل بك."
+      }
+     ]
+    },
+    {
+     "name_en": "Future Continuous",
+     "name_ar": "المستقبل المستمر",
+     "form": "will be + فعل+ing",
+     "usage_ar": "شيء سيكون مستمرًا في المستقبل",
+     "examples": [
+      {
+       "en": "I will be working at 8 PM.",
+       "ph": "",
+       "ar": "سأكون أعمل الساعة 8."
+      },
+      {
+       "en": "They will be waiting for you.",
+       "ph": "",
+       "ar": "سيكونون بانتظارك."
+      }
+     ]
+    },
+    {
+     "name_en": "Future Perfect",
+     "name_ar": "المستقبل التام",
+     "form": "will have + التصريف الثالث",
+     "usage_ar": "شيء سيكون قد انتهى قبل وقت معين في المستقبل",
+     "examples": [
+      {
+       "en": "I will have finished by tomorrow.",
+       "ph": "",
+       "ar": "سأكون قد أنهيت بحلول الغد."
+      },
+      {
+       "en": "She will have arrived before noon.",
+       "ph": "",
+       "ar": "ستكون قد وصلت قبل الظهر."
+      }
+     ]
+    },
+    {
+     "name_en": "Future Perfect Continuous",
+     "name_ar": "المستقبل التام المستمر",
+     "form": "will have been + فعل+ing",
+     "usage_ar": "شيء سيستمر لفترة في المستقبل قبل ما ينتهي",
+     "examples": [
+      {
+       "en": "I will have been studying for three hours by 5 PM.",
+       "ph": "",
+       "ar": "سأكون أدرس لثلاث ساعات بحلول الخامسة."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "top100_verbs",
+  "title_ar": "أهم 100 فعل",
+  "title_en": "Top 100 Verbs",
+  "kind": "wordlist",
+  "content": {
+   "items": [
+    {
+     "en": "be",
+     "ar": "يكون"
+    },
+    {
+     "en": "have",
+     "ar": "يملك"
+    },
+    {
+     "en": "do",
+     "ar": "يفعل"
+    },
+    {
+     "en": "say",
+     "ar": "يقول"
+    },
+    {
+     "en": "go",
+     "ar": "يذهب"
+    },
+    {
+     "en": "get",
+     "ar": "يحصل على"
+    },
+    {
+     "en": "make",
+     "ar": "يصنع"
+    },
+    {
+     "en": "know",
+     "ar": "يعرف"
+    },
+    {
+     "en": "think",
+     "ar": "يفكر"
+    },
+    {
+     "en": "take",
+     "ar": "يأخذ"
+    },
+    {
+     "en": "see",
+     "ar": "يرى"
+    },
+    {
+     "en": "come",
+     "ar": "يأتي"
+    },
+    {
+     "en": "want",
+     "ar": "يريد"
+    },
+    {
+     "en": "look",
+     "ar": "ينظر"
+    },
+    {
+     "en": "use",
+     "ar": "يستخدم"
+    },
+    {
+     "en": "find",
+     "ar": "يجد"
+    },
+    {
+     "en": "give",
+     "ar": "يعطي"
+    },
+    {
+     "en": "tell",
+     "ar": "يخبر"
+    },
+    {
+     "en": "work",
+     "ar": "يعمل"
+    },
+    {
+     "en": "call",
+     "ar": "ينادي"
+    },
+    {
+     "en": "try",
+     "ar": "يحاول"
+    },
+    {
+     "en": "ask",
+     "ar": "يسأل"
+    },
+    {
+     "en": "need",
+     "ar": "يحتاج"
+    },
+    {
+     "en": "feel",
+     "ar": "يشعر"
+    },
+    {
+     "en": "become",
+     "ar": "يصبح"
+    },
+    {
+     "en": "leave",
+     "ar": "يغادر"
+    },
+    {
+     "en": "put",
+     "ar": "يضع"
+    },
+    {
+     "en": "mean",
+     "ar": "يعني"
+    },
+    {
+     "en": "keep",
+     "ar": "يحتفظ"
+    },
+    {
+     "en": "let",
+     "ar": "يدع"
+    },
+    {
+     "en": "begin",
+     "ar": "يبدأ"
+    },
+    {
+     "en": "seem",
+     "ar": "يبدو"
+    },
+    {
+     "en": "help",
+     "ar": "يساعد"
+    },
+    {
+     "en": "talk",
+     "ar": "يتحدث"
+    },
+    {
+     "en": "turn",
+     "ar": "يدير/يلف"
+    },
+    {
+     "en": "start",
+     "ar": "يبدأ"
+    },
+    {
+     "en": "show",
+     "ar": "يُظهر"
+    },
+    {
+     "en": "hear",
+     "ar": "يسمع"
+    },
+    {
+     "en": "play",
+     "ar": "يلعب"
+    },
+    {
+     "en": "run",
+     "ar": "يجري"
+    },
+    {
+     "en": "move",
+     "ar": "يحرك"
+    },
+    {
+     "en": "like",
+     "ar": "يحب"
+    },
+    {
+     "en": "live",
+     "ar": "يعيش"
+    },
+    {
+     "en": "believe",
+     "ar": "يصدّق"
+    },
+    {
+     "en": "bring",
+     "ar": "يحضر"
+    },
+    {
+     "en": "happen",
+     "ar": "يحدث"
+    },
+    {
+     "en": "write",
+     "ar": "يكتب"
+    },
+    {
+     "en": "sit",
+     "ar": "يجلس"
+    },
+    {
+     "en": "stand",
+     "ar": "يقف"
+    },
+    {
+     "en": "lose",
+     "ar": "يفقد"
+    },
+    {
+     "en": "pay",
+     "ar": "يدفع"
+    },
+    {
+     "en": "meet",
+     "ar": "يقابل"
+    },
+    {
+     "en": "include",
+     "ar": "يتضمن"
+    },
+    {
+     "en": "continue",
+     "ar": "يستمر"
+    },
+    {
+     "en": "set",
+     "ar": "يضبط/يحدد"
+    },
+    {
+     "en": "learn",
+     "ar": "يتعلم"
+    },
+    {
+     "en": "change",
+     "ar": "يغيّر"
+    },
+    {
+     "en": "lead",
+     "ar": "يقود"
+    },
+    {
+     "en": "understand",
+     "ar": "يفهم"
+    },
+    {
+     "en": "watch",
+     "ar": "يشاهد"
+    },
+    {
+     "en": "follow",
+     "ar": "يتبع"
+    },
+    {
+     "en": "stop",
+     "ar": "يتوقف"
+    },
+    {
+     "en": "create",
+     "ar": "يُنشئ"
+    },
+    {
+     "en": "speak",
+     "ar": "يتكلم"
+    },
+    {
+     "en": "read",
+     "ar": "يقرأ"
+    },
+    {
+     "en": "allow",
+     "ar": "يسمح"
+    },
+    {
+     "en": "add",
+     "ar": "يضيف"
+    },
+    {
+     "en": "spend",
+     "ar": "ينفق/يقضي"
+    },
+    {
+     "en": "grow",
+     "ar": "ينمو"
+    },
+    {
+     "en": "open",
+     "ar": "يفتح"
+    },
+    {
+     "en": "walk",
+     "ar": "يمشي"
+    },
+    {
+     "en": "win",
+     "ar": "يفوز"
+    },
+    {
+     "en": "offer",
+     "ar": "يعرض"
+    },
+    {
+     "en": "remember",
+     "ar": "يتذكر"
+    },
+    {
+     "en": "love",
+     "ar": "يحب"
+    },
+    {
+     "en": "consider",
+     "ar": "يعتبر"
+    },
+    {
+     "en": "appear",
+     "ar": "يظهر"
+    },
+    {
+     "en": "buy",
+     "ar": "يشتري"
+    },
+    {
+     "en": "wait",
+     "ar": "ينتظر"
+    },
+    {
+     "en": "serve",
+     "ar": "يخدم"
+    },
+    {
+     "en": "die",
+     "ar": "يموت"
+    },
+    {
+     "en": "send",
+     "ar": "يرسل"
+    },
+    {
+     "en": "expect",
+     "ar": "يتوقع"
+    },
+    {
+     "en": "build",
+     "ar": "يبني"
+    },
+    {
+     "en": "stay",
+     "ar": "يبقى"
+    },
+    {
+     "en": "fall",
+     "ar": "يسقط"
+    },
+    {
+     "en": "cut",
+     "ar": "يقطع"
+    },
+    {
+     "en": "reach",
+     "ar": "يصل"
+    },
+    {
+     "en": "kill",
+     "ar": "يقتل"
+    },
+    {
+     "en": "remain",
+     "ar": "يبقى/يظل"
+    },
+    {
+     "en": "suggest",
+     "ar": "يقترح"
+    },
+    {
+     "en": "raise",
+     "ar": "يرفع"
+    },
+    {
+     "en": "pass",
+     "ar": "يمر"
+    },
+    {
+     "en": "sell",
+     "ar": "يبيع"
+    },
+    {
+     "en": "require",
+     "ar": "يتطلب"
+    },
+    {
+     "en": "report",
+     "ar": "يبلّغ"
+    },
+    {
+     "en": "decide",
+     "ar": "يقرر"
+    },
+    {
+     "en": "pull",
+     "ar": "يسحب"
+    },
+    {
+     "en": "return",
+     "ar": "يعود/يُرجع"
+    },
+    {
+     "en": "explain",
+     "ar": "يشرح"
+    },
+    {
+     "en": "hope",
+     "ar": "يأمل"
+    },
+    {
+     "en": "develop",
+     "ar": "يطوّر"
+    },
+    {
+     "en": "carry",
+     "ar": "يحمل"
+    }
+   ]
+  }
+ },
+ {
+  "id": "top100_objects",
+  "title_ar": "أهم 100 اسم شيء",
+  "title_en": "Top 100 Objects",
+  "kind": "wordlist",
+  "content": {
+   "items": [
+    {
+     "en": "table",
+     "ar": "طاولة"
+    },
+    {
+     "en": "chair",
+     "ar": "كرسي"
+    },
+    {
+     "en": "door",
+     "ar": "باب"
+    },
+    {
+     "en": "window",
+     "ar": "نافذة"
+    },
+    {
+     "en": "phone",
+     "ar": "هاتف"
+    },
+    {
+     "en": "computer",
+     "ar": "حاسوب"
+    },
+    {
+     "en": "book",
+     "ar": "كتاب"
+    },
+    {
+     "en": "pen",
+     "ar": "قلم"
+    },
+    {
+     "en": "bag",
+     "ar": "حقيبة"
+    },
+    {
+     "en": "key",
+     "ar": "مفتاح"
+    },
+    {
+     "en": "car",
+     "ar": "سيارة"
+    },
+    {
+     "en": "bus",
+     "ar": "حافلة"
+    },
+    {
+     "en": "bicycle",
+     "ar": "دراجة"
+    },
+    {
+     "en": "house",
+     "ar": "منزل"
+    },
+    {
+     "en": "room",
+     "ar": "غرفة"
+    },
+    {
+     "en": "bed",
+     "ar": "سرير"
+    },
+    {
+     "en": "kitchen",
+     "ar": "مطبخ"
+    },
+    {
+     "en": "bathroom",
+     "ar": "حمام"
+    },
+    {
+     "en": "mirror",
+     "ar": "مرآة"
+    },
+    {
+     "en": "clock",
+     "ar": "ساعة حائط"
+    },
+    {
+     "en": "lamp",
+     "ar": "مصباح"
+    },
+    {
+     "en": "television",
+     "ar": "تلفاز"
+    },
+    {
+     "en": "camera",
+     "ar": "كاميرا"
+    },
+    {
+     "en": "wallet",
+     "ar": "محفظة"
+    },
+    {
+     "en": "money",
+     "ar": "مال"
+    },
+    {
+     "en": "card",
+     "ar": "بطاقة"
+    },
+    {
+     "en": "bottle",
+     "ar": "زجاجة"
+    },
+    {
+     "en": "cup",
+     "ar": "كوب"
+    },
+    {
+     "en": "plate",
+     "ar": "صحن"
+    },
+    {
+     "en": "spoon",
+     "ar": "ملعقة"
+    },
+    {
+     "en": "fork",
+     "ar": "شوكة"
+    },
+    {
+     "en": "knife",
+     "ar": "سكين"
+    },
+    {
+     "en": "towel",
+     "ar": "منشفة"
+    },
+    {
+     "en": "soap",
+     "ar": "صابون"
+    },
+    {
+     "en": "brush",
+     "ar": "فرشاة"
+    },
+    {
+     "en": "comb",
+     "ar": "مشط"
+    },
+    {
+     "en": "shoe",
+     "ar": "حذاء"
+    },
+    {
+     "en": "sock",
+     "ar": "جورب"
+    },
+    {
+     "en": "shirt",
+     "ar": "قميص"
+    },
+    {
+     "en": "trousers",
+     "ar": "بنطال"
+    },
+    {
+     "en": "dress",
+     "ar": "فستان"
+    },
+    {
+     "en": "hat",
+     "ar": "قبعة"
+    },
+    {
+     "en": "glasses",
+     "ar": "نظارة"
+    },
+    {
+     "en": "umbrella",
+     "ar": "مظلة"
+    },
+    {
+     "en": "box",
+     "ar": "صندوق"
+    },
+    {
+     "en": "bag",
+     "ar": "حقيبة"
+    },
+    {
+     "en": "basket",
+     "ar": "سلة"
+    },
+    {
+     "en": "ball",
+     "ar": "كرة"
+    },
+    {
+     "en": "toy",
+     "ar": "لعبة"
+    },
+    {
+     "en": "gift",
+     "ar": "هدية"
+    },
+    {
+     "en": "letter",
+     "ar": "رسالة"
+    },
+    {
+     "en": "envelope",
+     "ar": "مظروف"
+    },
+    {
+     "en": "stamp",
+     "ar": "طابع بريد"
+    },
+    {
+     "en": "newspaper",
+     "ar": "جريدة"
+    },
+    {
+     "en": "magazine",
+     "ar": "مجلة"
+    },
+    {
+     "en": "map",
+     "ar": "خريطة"
+    },
+    {
+     "en": "ticket",
+     "ar": "تذكرة"
+    },
+    {
+     "en": "passport",
+     "ar": "جواز سفر"
+    },
+    {
+     "en": "suitcase",
+     "ar": "حقيبة سفر"
+    },
+    {
+     "en": "backpack",
+     "ar": "حقيبة ظهر"
+    },
+    {
+     "en": "wallet",
+     "ar": "محفظة"
+    },
+    {
+     "en": "ring",
+     "ar": "خاتم"
+    },
+    {
+     "en": "watch",
+     "ar": "ساعة يد"
+    },
+    {
+     "en": "necklace",
+     "ar": "عقد"
+    },
+    {
+     "en": "earring",
+     "ar": "قرط"
+    },
+    {
+     "en": "glove",
+     "ar": "قفاز"
+    },
+    {
+     "en": "scarf",
+     "ar": "وشاح"
+    },
+    {
+     "en": "belt",
+     "ar": "حزام"
+    },
+    {
+     "en": "jacket",
+     "ar": "سترة"
+    },
+    {
+     "en": "coat",
+     "ar": "معطف"
+    },
+    {
+     "en": "blanket",
+     "ar": "بطانية"
+    },
+    {
+     "en": "pillow",
+     "ar": "وسادة"
+    },
+    {
+     "en": "sheet",
+     "ar": "ملاءة"
+    },
+    {
+     "en": "curtain",
+     "ar": "ستارة"
+    },
+    {
+     "en": "carpet",
+     "ar": "سجادة"
+    },
+    {
+     "en": "sofa",
+     "ar": "أريكة"
+    },
+    {
+     "en": "shelf",
+     "ar": "رف"
+    },
+    {
+     "en": "cupboard",
+     "ar": "خزانة"
+    },
+    {
+     "en": "drawer",
+     "ar": "درج"
+    },
+    {
+     "en": "fridge",
+     "ar": "ثلاجة"
+    },
+    {
+     "en": "stove",
+     "ar": "موقد"
+    },
+    {
+     "en": "oven",
+     "ar": "فرن"
+    },
+    {
+     "en": "sink",
+     "ar": "حوض"
+    },
+    {
+     "en": "bucket",
+     "ar": "دلو"
+    },
+    {
+     "en": "broom",
+     "ar": "مكنسة"
+    },
+    {
+     "en": "ladder",
+     "ar": "سُلّم"
+    },
+    {
+     "en": "hammer",
+     "ar": "مطرقة"
+    },
+    {
+     "en": "nail",
+     "ar": "مسمار"
+    },
+    {
+     "en": "screw",
+     "ar": "برغي"
+    },
+    {
+     "en": "rope",
+     "ar": "حبل"
+    },
+    {
+     "en": "chain",
+     "ar": "سلسلة"
+    },
+    {
+     "en": "battery",
+     "ar": "بطارية"
+    },
+    {
+     "en": "charger",
+     "ar": "شاحن"
+    },
+    {
+     "en": "cable",
+     "ar": "كابل"
+    },
+    {
+     "en": "remote",
+     "ar": "جهاز تحكم"
+    },
+    {
+     "en": "keyboard",
+     "ar": "لوحة مفاتيح"
+    },
+    {
+     "en": "mouse",
+     "ar": "فأرة"
+    },
+    {
+     "en": "screen",
+     "ar": "شاشة"
+    },
+    {
+     "en": "speaker",
+     "ar": "سماعة"
+    }
+   ]
+  }
+ },
+ {
+  "id": "days_of_week",
+  "title_ar": "أيام الأسبوع",
+  "title_en": "Days of the Week",
+  "kind": "table",
+  "content": {
+   "rows": [
+    {
+     "en": "Monday",
+     "ar": "الإثنين",
+     "ph": "مانداي"
+    },
+    {
+     "en": "Tuesday",
+     "ar": "الثلاثاء",
+     "ph": "تيوزداي"
+    },
+    {
+     "en": "Wednesday",
+     "ar": "الأربعاء",
+     "ph": "وينزداي"
+    },
+    {
+     "en": "Thursday",
+     "ar": "الخميس",
+     "ph": "ثرزداي"
+    },
+    {
+     "en": "Friday",
+     "ar": "الجمعة",
+     "ph": "فرايداي"
+    },
+    {
+     "en": "Saturday",
+     "ar": "السبت",
+     "ph": "ساترداي"
+    },
+    {
+     "en": "Sunday",
+     "ar": "الأحد",
+     "ph": "ساندي"
+    }
+   ]
+  }
+ },
+ {
+  "id": "colors",
+  "title_ar": "ألوان",
+  "title_en": "Colors",
+  "kind": "table",
+  "content": {
+   "rows": [
+    {
+     "en": "Red",
+     "ar": "أحمر",
+     "ph": "ِرد"
+    },
+    {
+     "en": "Blue",
+     "ar": "أزرق",
+     "ph": "بلو"
+    },
+    {
+     "en": "Green",
+     "ar": "أخضر",
+     "ph": "غرين"
+    },
+    {
+     "en": "Yellow",
+     "ar": "أصفر",
+     "ph": "يلو"
+    },
+    {
+     "en": "Black",
+     "ar": "أسود",
+     "ph": "بلاك"
+    },
+    {
+     "en": "White",
+     "ar": "أبيض",
+     "ph": "وايت"
+    },
+    {
+     "en": "Orange",
+     "ar": "برتقالي",
+     "ph": "أورنج"
+    },
+    {
+     "en": "Purple",
+     "ar": "بنفسجي",
+     "ph": "بربل"
+    },
+    {
+     "en": "Pink",
+     "ar": "وردي",
+     "ph": "بينك"
+    },
+    {
+     "en": "Brown",
+     "ar": "بني",
+     "ph": "براون"
+    },
+    {
+     "en": "Gray",
+     "ar": "رمادي",
+     "ph": "غراي"
+    },
+    {
+     "en": "Gold",
+     "ar": "ذهبي",
+     "ph": "غولد"
+    },
+    {
+     "en": "Silver",
+     "ar": "فضي",
+     "ph": "سيلفر"
+    },
+    {
+     "en": "Beige",
+     "ar": "بيج",
+     "ph": "بيج"
+    }
+   ]
+  }
+ },
+ {
+  "id": "top100_adjectives",
+  "title_ar": "أهم 100 صفة",
+  "title_en": "Top 100 Adjectives",
+  "kind": "wordlist",
+  "content": {
+   "items": [
+    {
+     "en": "good",
+     "ar": "جيد"
+    },
+    {
+     "en": "bad",
+     "ar": "سيء"
+    },
+    {
+     "en": "big",
+     "ar": "كبير"
+    },
+    {
+     "en": "small",
+     "ar": "صغير"
+    },
+    {
+     "en": "new",
+     "ar": "جديد"
+    },
+    {
+     "en": "old",
+     "ar": "قديم"
+    },
+    {
+     "en": "young",
+     "ar": "صغير السن"
+    },
+    {
+     "en": "happy",
+     "ar": "سعيد"
+    },
+    {
+     "en": "sad",
+     "ar": "حزين"
+    },
+    {
+     "en": "easy",
+     "ar": "سهل"
+    },
+    {
+     "en": "hard",
+     "ar": "صعب"
+    },
+    {
+     "en": "fast",
+     "ar": "سريع"
+    },
+    {
+     "en": "slow",
+     "ar": "بطيء"
+    },
+    {
+     "en": "hot",
+     "ar": "حار"
+    },
+    {
+     "en": "cold",
+     "ar": "بارد"
+    },
+    {
+     "en": "warm",
+     "ar": "دافئ"
+    },
+    {
+     "en": "cool",
+     "ar": "بارد لطيف"
+    },
+    {
+     "en": "clean",
+     "ar": "نظيف"
+    },
+    {
+     "en": "dirty",
+     "ar": "متسخ"
+    },
+    {
+     "en": "beautiful",
+     "ar": "جميل"
+    },
+    {
+     "en": "ugly",
+     "ar": "قبيح"
+    },
+    {
+     "en": "strong",
+     "ar": "قوي"
+    },
+    {
+     "en": "weak",
+     "ar": "ضعيف"
+    },
+    {
+     "en": "rich",
+     "ar": "غني"
+    },
+    {
+     "en": "poor",
+     "ar": "فقير"
+    },
+    {
+     "en": "tall",
+     "ar": "طويل"
+    },
+    {
+     "en": "short",
+     "ar": "قصير"
+    },
+    {
+     "en": "long",
+     "ar": "طويل (مسافة)"
+    },
+    {
+     "en": "wide",
+     "ar": "عريض"
+    },
+    {
+     "en": "narrow",
+     "ar": "ضيق"
+    },
+    {
+     "en": "thick",
+     "ar": "سميك"
+    },
+    {
+     "en": "thin",
+     "ar": "رفيع"
+    },
+    {
+     "en": "heavy",
+     "ar": "ثقيل"
+    },
+    {
+     "en": "light",
+     "ar": "خفيف"
+    },
+    {
+     "en": "deep",
+     "ar": "عميق"
+    },
+    {
+     "en": "shallow",
+     "ar": "ضحل"
+    },
+    {
+     "en": "loud",
+     "ar": "صاخب"
+    },
+    {
+     "en": "quiet",
+     "ar": "هادئ"
+    },
+    {
+     "en": "bright",
+     "ar": "مشرق"
+    },
+    {
+     "en": "dark",
+     "ar": "مظلم"
+    },
+    {
+     "en": "early",
+     "ar": "مبكر"
+    },
+    {
+     "en": "late",
+     "ar": "متأخر"
+    },
+    {
+     "en": "near",
+     "ar": "قريب"
+    },
+    {
+     "en": "far",
+     "ar": "بعيد"
+    },
+    {
+     "en": "full",
+     "ar": "ممتلئ"
+    },
+    {
+     "en": "empty",
+     "ar": "فارغ"
+    },
+    {
+     "en": "high",
+     "ar": "مرتفع"
+    },
+    {
+     "en": "low",
+     "ar": "منخفض"
+    },
+    {
+     "en": "open",
+     "ar": "مفتوح"
+    },
+    {
+     "en": "closed",
+     "ar": "مغلق"
+    },
+    {
+     "en": "busy",
+     "ar": "مشغول"
+    },
+    {
+     "en": "free",
+     "ar": "حر"
+    },
+    {
+     "en": "difficult",
+     "ar": "صعب"
+    },
+    {
+     "en": "simple",
+     "ar": "بسيط"
+    },
+    {
+     "en": "important",
+     "ar": "مهم"
+    },
+    {
+     "en": "useless",
+     "ar": "عديم الفائدة"
+    },
+    {
+     "en": "useful",
+     "ar": "مفيد"
+    },
+    {
+     "en": "dangerous",
+     "ar": "خطير"
+    },
+    {
+     "en": "safe",
+     "ar": "آمن"
+    },
+    {
+     "en": "true",
+     "ar": "صحيح"
+    },
+    {
+     "en": "false",
+     "ar": "خاطئ"
+    },
+    {
+     "en": "real",
+     "ar": "حقيقي"
+    },
+    {
+     "en": "famous",
+     "ar": "مشهور"
+    },
+    {
+     "en": "strange",
+     "ar": "غريب"
+    },
+    {
+     "en": "normal",
+     "ar": "طبيعي"
+    },
+    {
+     "en": "careful",
+     "ar": "حذر"
+    },
+    {
+     "en": "careless",
+     "ar": "غير حذر"
+    },
+    {
+     "en": "brave",
+     "ar": "شجاع"
+    },
+    {
+     "en": "afraid",
+     "ar": "خائف"
+    },
+    {
+     "en": "angry",
+     "ar": "غاضب"
+    },
+    {
+     "en": "calm",
+     "ar": "هادئ"
+    },
+    {
+     "en": "kind",
+     "ar": "لطيف"
+    },
+    {
+     "en": "cruel",
+     "ar": "قاسٍ"
+    },
+    {
+     "en": "honest",
+     "ar": "صادق"
+    },
+    {
+     "en": "friendly",
+     "ar": "ودود"
+    },
+    {
+     "en": "polite",
+     "ar": "مهذب"
+    },
+    {
+     "en": "rude",
+     "ar": "وقح"
+    },
+    {
+     "en": "funny",
+     "ar": "مضحك"
+    },
+    {
+     "en": "serious",
+     "ar": "جاد"
+    },
+    {
+     "en": "proud",
+     "ar": "فخور"
+    },
+    {
+     "en": "shy",
+     "ar": "خجول"
+    },
+    {
+     "en": "smart",
+     "ar": "ذكي"
+    },
+    {
+     "en": "foolish",
+     "ar": "أحمق"
+    },
+    {
+     "en": "healthy",
+     "ar": "بصحة جيدة"
+    },
+    {
+     "en": "sick",
+     "ar": "مريض"
+    },
+    {
+     "en": "hungry",
+     "ar": "جائع"
+    },
+    {
+     "en": "thirsty",
+     "ar": "عطشان"
+    },
+    {
+     "en": "tired",
+     "ar": "متعب"
+    },
+    {
+     "en": "sleepy",
+     "ar": "نعسان"
+    },
+    {
+     "en": "comfortable",
+     "ar": "مريح"
+    },
+    {
+     "en": "uncomfortable",
+     "ar": "غير مريح"
+    },
+    {
+     "en": "expensive",
+     "ar": "غالي"
+    },
+    {
+     "en": "cheap",
+     "ar": "رخيص"
+    },
+    {
+     "en": "modern",
+     "ar": "حديث"
+    },
+    {
+     "en": "ancient",
+     "ar": "قديم جداً"
+    },
+    {
+     "en": "fresh",
+     "ar": "طازج"
+    },
+    {
+     "en": "rotten",
+     "ar": "فاسد"
+    },
+    {
+     "en": "soft",
+     "ar": "ناعم"
+    },
+    {
+     "en": "hard",
+     "ar": "صلب"
+    },
+    {
+     "en": "sweet",
+     "ar": "حلو"
+    },
+    {
+     "en": "sour",
+     "ar": "حامض"
+    },
+    {
+     "en": "bitter",
+     "ar": "مر"
+    },
+    {
+     "en": "salty",
+     "ar": "مالح"
+    }
+   ]
+  }
+ },
+ {
+  "id": "top100_nouns",
+  "title_ar": "أهم 100 اسم",
+  "title_en": "Top 100 Nouns",
+  "kind": "wordlist",
+  "content": {
+   "items": [
+    {
+     "en": "time",
+     "ar": "وقت"
+    },
+    {
+     "en": "year",
+     "ar": "سنة"
+    },
+    {
+     "en": "people",
+     "ar": "أناس"
+    },
+    {
+     "en": "way",
+     "ar": "طريقة"
+    },
+    {
+     "en": "day",
+     "ar": "يوم"
+    },
+    {
+     "en": "man",
+     "ar": "رجل"
+    },
+    {
+     "en": "thing",
+     "ar": "شيء"
+    },
+    {
+     "en": "woman",
+     "ar": "امرأة"
+    },
+    {
+     "en": "life",
+     "ar": "حياة"
+    },
+    {
+     "en": "child",
+     "ar": "طفل"
+    },
+    {
+     "en": "world",
+     "ar": "عالم"
+    },
+    {
+     "en": "school",
+     "ar": "مدرسة"
+    },
+    {
+     "en": "state",
+     "ar": "ولاية"
+    },
+    {
+     "en": "family",
+     "ar": "عائلة"
+    },
+    {
+     "en": "student",
+     "ar": "طالب"
+    },
+    {
+     "en": "group",
+     "ar": "مجموعة"
+    },
+    {
+     "en": "country",
+     "ar": "دولة"
+    },
+    {
+     "en": "problem",
+     "ar": "مشكلة"
+    },
+    {
+     "en": "hand",
+     "ar": "يد"
+    },
+    {
+     "en": "part",
+     "ar": "جزء"
+    },
+    {
+     "en": "place",
+     "ar": "مكان"
+    },
+    {
+     "en": "case",
+     "ar": "حالة"
+    },
+    {
+     "en": "week",
+     "ar": "أسبوع"
+    },
+    {
+     "en": "company",
+     "ar": "شركة"
+    },
+    {
+     "en": "system",
+     "ar": "نظام"
+    },
+    {
+     "en": "program",
+     "ar": "برنامج"
+    },
+    {
+     "en": "question",
+     "ar": "سؤال"
+    },
+    {
+     "en": "work",
+     "ar": "عمل"
+    },
+    {
+     "en": "government",
+     "ar": "حكومة"
+    },
+    {
+     "en": "number",
+     "ar": "رقم"
+    },
+    {
+     "en": "night",
+     "ar": "ليلة"
+    },
+    {
+     "en": "point",
+     "ar": "نقطة"
+    },
+    {
+     "en": "home",
+     "ar": "منزل"
+    },
+    {
+     "en": "water",
+     "ar": "ماء"
+    },
+    {
+     "en": "room",
+     "ar": "غرفة"
+    },
+    {
+     "en": "mother",
+     "ar": "أم"
+    },
+    {
+     "en": "area",
+     "ar": "منطقة"
+    },
+    {
+     "en": "money",
+     "ar": "مال"
+    },
+    {
+     "en": "story",
+     "ar": "قصة"
+    },
+    {
+     "en": "fact",
+     "ar": "حقيقة"
+    },
+    {
+     "en": "month",
+     "ar": "شهر"
+    },
+    {
+     "en": "lot",
+     "ar": "كثير"
+    },
+    {
+     "en": "right",
+     "ar": "حق"
+    },
+    {
+     "en": "study",
+     "ar": "دراسة"
+    },
+    {
+     "en": "book",
+     "ar": "كتاب"
+    },
+    {
+     "en": "eye",
+     "ar": "عين"
+    },
+    {
+     "en": "job",
+     "ar": "وظيفة"
+    },
+    {
+     "en": "word",
+     "ar": "كلمة"
+    },
+    {
+     "en": "business",
+     "ar": "أعمال"
+    },
+    {
+     "en": "issue",
+     "ar": "قضية"
+    },
+    {
+     "en": "side",
+     "ar": "جانب"
+    },
+    {
+     "en": "kind",
+     "ar": "نوع"
+    },
+    {
+     "en": "head",
+     "ar": "رأس"
+    },
+    {
+     "en": "house",
+     "ar": "بيت"
+    },
+    {
+     "en": "service",
+     "ar": "خدمة"
+    },
+    {
+     "en": "friend",
+     "ar": "صديق"
+    },
+    {
+     "en": "father",
+     "ar": "أب"
+    },
+    {
+     "en": "power",
+     "ar": "قوة"
+    },
+    {
+     "en": "hour",
+     "ar": "ساعة"
+    },
+    {
+     "en": "game",
+     "ar": "لعبة"
+    },
+    {
+     "en": "line",
+     "ar": "خط"
+    },
+    {
+     "en": "end",
+     "ar": "نهاية"
+    },
+    {
+     "en": "member",
+     "ar": "عضو"
+    },
+    {
+     "en": "law",
+     "ar": "قانون"
+    },
+    {
+     "en": "car",
+     "ar": "سيارة"
+    },
+    {
+     "en": "city",
+     "ar": "مدينة"
+    },
+    {
+     "en": "community",
+     "ar": "مجتمع"
+    },
+    {
+     "en": "name",
+     "ar": "اسم"
+    },
+    {
+     "en": "president",
+     "ar": "رئيس"
+    },
+    {
+     "en": "team",
+     "ar": "فريق"
+    },
+    {
+     "en": "minute",
+     "ar": "دقيقة"
+    },
+    {
+     "en": "idea",
+     "ar": "فكرة"
+    },
+    {
+     "en": "body",
+     "ar": "جسد"
+    },
+    {
+     "en": "information",
+     "ar": "معلومات"
+    },
+    {
+     "en": "back",
+     "ar": "ظهر"
+    },
+    {
+     "en": "parent",
+     "ar": "والد/والدة"
+    },
+    {
+     "en": "face",
+     "ar": "وجه"
+    },
+    {
+     "en": "others",
+     "ar": "آخرون"
+    },
+    {
+     "en": "level",
+     "ar": "مستوى"
+    },
+    {
+     "en": "office",
+     "ar": "مكتب"
+    },
+    {
+     "en": "door",
+     "ar": "باب"
+    },
+    {
+     "en": "health",
+     "ar": "صحة"
+    },
+    {
+     "en": "person",
+     "ar": "شخص"
+    },
+    {
+     "en": "art",
+     "ar": "فن"
+    },
+    {
+     "en": "war",
+     "ar": "حرب"
+    },
+    {
+     "en": "history",
+     "ar": "تاريخ"
+    },
+    {
+     "en": "party",
+     "ar": "حزب/حفلة"
+    },
+    {
+     "en": "result",
+     "ar": "نتيجة"
+    },
+    {
+     "en": "change",
+     "ar": "تغيير"
+    },
+    {
+     "en": "morning",
+     "ar": "صباح"
+    },
+    {
+     "en": "reason",
+     "ar": "سبب"
+    },
+    {
+     "en": "research",
+     "ar": "بحث"
+    },
+    {
+     "en": "girl",
+     "ar": "فتاة"
+    },
+    {
+     "en": "guy",
+     "ar": "شاب"
+    },
+    {
+     "en": "moment",
+     "ar": "لحظة"
+    },
+    {
+     "en": "air",
+     "ar": "هواء"
+    },
+    {
+     "en": "teacher",
+     "ar": "معلم"
+    },
+    {
+     "en": "force",
+     "ar": "قوة"
+    },
+    {
+     "en": "education",
+     "ar": "تعليم"
+    }
+   ]
+  }
+ }
+]

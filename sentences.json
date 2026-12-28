@@ -1,0 +1,1537 @@
+[
+  {
+    "id": "restaurants",
+    "title_ar": "المطاعم",
+    "title_en": "Restaurants",
+    "items": [
+      {
+        "ar": "كم شخص في مجموعتك؟",
+        "en": "How many people are in your group",
+        "ph": "هاو مني بيبل آر إن يور قروب"
+      },
+      {
+        "ar": "هل هذه الطاولة متاحة؟",
+        "en": "Is this table available",
+        "ph": "إز ذس تيبل أفيلبل"
+      },
+      {
+        "ar": "هل يمكنني الجلوس هنا؟",
+        "en": "Can I sit here",
+        "ph": "كان آي سِت هير"
+      },
+      {
+        "ar": "نحن شخصان فقط",
+        "en": "We are just two people",
+        "ph": "وي آر جست تو بيبل"
+      },
+      {
+        "ar": "أريد قائمة الطعام من فضلك",
+        "en": "I want the menu, please",
+        "ph": "آي وانت ذا مينيو، بليز"
+      },
+      {
+        "ar": "هل يمكنني رؤية قائمة الطعام؟",
+        "en": "Can I see the menu",
+        "ph": "كان آي سي ذا مينيو"
+      },
+      {
+        "ar": "هل هذه قائمة الطعام الخاصة بالفطور؟",
+        "en": "Is this the breakfast menu",
+        "ph": "إز ذس ذا بريكفست مينيو"
+      },
+      {
+        "ar": "هل هذه قائمة الطعام الخاصة بالغداء؟",
+        "en": "Is this the lunch menu",
+        "ph": "إز ذس ذا لانش مينيو"
+      },
+      {
+        "ar": "هل لديكم قائمة طعام باللغة الإنجليزية؟",
+        "en": "Do you have a menu in English",
+        "ph": "دو يو هاف أ مينيو إن إنقلش"
+      },
+      {
+        "ar": "هل هذه قائمة الطعام الخاصة بالعشاء؟",
+        "en": "Is this the dinner menu",
+        "ph": "إز ذس ذا دينر مينيو"
+      },
+      {
+        "ar": "هل يمكنني الحصول على توصية؟",
+        "en": "Can I get a recommendation",
+        "ph": "كان آي قت أ ركومنديشن"
+      },
+      {
+        "ar": "هل هذا نباتي؟",
+        "en": "Is this vegetarian",
+        "ph": "إز ذس فيجيتيريان"
+      },
+      {
+        "ar": "هل هو حلال؟",
+        "en": "Is it halal",
+        "ph": "إز إت حلال"
+      },
+      {
+        "ar": "هل هذا حار؟",
+        "en": "Is this spicy",
+        "ph": "إز ذس سبايسي"
+      },
+      {
+        "ar": "ما هو الطبق الأكثر شهرة هنا؟",
+        "en": "What is the most popular dish here",
+        "ph": "وات إز ذا موست بوبيولر دش هير"
+      },
+      {
+        "ar": "أنا أعاني من حساسية تجاه الفول السوداني",
+        "en": "I am allergic to peanuts",
+        "ph": "آي آم أليرجك تو بينتس"
+      },
+      {
+        "ar": "أريد طلب هذا الطبق",
+        "en": "I want to order this dish",
+        "ph": "آي وانت تو أوردر ذس دش"
+      },
+      {
+        "ar": "لا أريد جبن",
+        "en": "I do not want cheese",
+        "ph": "آي دونت وانت تشيز"
+      },
+      {
+        "ar": "هل يحتوي هذا على مكسرات؟",
+        "en": "Does this contain nuts",
+        "ph": "دز ذس كونتين ناتس"
+      },
+      {
+        "ar": "هل يمكنك أن تجعله بدون لحم؟",
+        "en": "Can you make it without meat",
+        "ph": "كان يو مييك إت ويذاوت ميت"
+      },
+      {
+        "ar": "هل يمكنني تغيير طلبي؟",
+        "en": "Can I change my order",
+        "ph": "كان آي تشينج ماي أوردر"
+      },
+      {
+        "ar": "أريد نفس الطبق",
+        "en": "I want the same dish",
+        "ph": "آي وانت ذا سيم دش"
+      },
+      {
+        "ar": "لا أريد بصل",
+        "en": "I do not want onions",
+        "ph": "آي دونت وانت أونينز"
+      },
+      {
+        "ar": "أريد هذا من فضلك",
+        "en": "I want this one, please",
+        "ph": "آي وانت ذس وان، بليز"
+      },
+      {
+        "ar": "هل يمكنني الحصول عليه بدون ملح؟",
+        "en": "Can I have it without salt",
+        "ph": "كان آي هاف إت ويذاوت سولت"
+      },
+      {
+        "ar": "هل يمكنك أن تجعله أقل حرارة؟",
+        "en": "Can you make it less spicy",
+        "ph": "كان يو مييك إت لس سبايسي"
+      },
+      {
+        "ar": "هل هو مناسب للنباتيين؟",
+        "en": "Is it suitable for vegetarians",
+        "ph": "إز إت سوتبل فور فيجيتيريانز"
+      },
+      {
+        "ar": "هل لديكم قائمة للأطفال؟",
+        "en": "Do you have a kids' menu",
+        "ph": "دو يو هاف أ كيدز مينيو"
+      },
+      {
+        "ar": "هل يمكنني رؤية المكونات؟",
+        "en": "Can I see the ingredients",
+        "ph": "كان آي سي ذا إنقريديانتس"
+      },
+      {
+        "ar": "أريد طلب شيء حلو",
+        "en": "I want to order something sweet",
+        "ph": "آي وانت تو أوردر سمثينق سويت"
+      },
+      {
+        "ar": "هل يأتي هذا الطبق مع خبز؟",
+        "en": "Does this dish come with bread",
+        "ph": "دز ذس دش كم ويذ بريد"
+      },
+      {
+        "ar": "هل يمكنني الحصول على ماء؟",
+        "en": "Can I have some water",
+        "ph": "كان آي هاف سم ووتر"
+      },
+      {
+        "ar": "هل هو بارد أم حار؟",
+        "en": "Is it cold or hot",
+        "ph": "إز إت كولد أور هوت"
+      },
+      {
+        "ar": "هل يمكنني إضافة مشروب؟",
+        "en": "Can I add a drink",
+        "ph": "كان آي آد أ درينك"
+      },
+      {
+        "ar": "أريد شاي بدون سكر",
+        "en": "I want tea without sugar",
+        "ph": "آي وانت تي ويذاوت شوقر"
+      },
+      {
+        "ar": "هل تقدمون القهوة التركية؟",
+        "en": "Do you serve Turkish coffee",
+        "ph": "دو يو سيرف تركش كوفي"
+      },
+      {
+        "ar": "أريد عصير برتقال طازج",
+        "en": "I want fresh orange juice",
+        "ph": "آي وانت فرش أورنج جوس"
+      },
+      {
+        "ar": "أريد كوب شاي بالحليب",
+        "en": "I want a cup of tea with milk",
+        "ph": "آي وانت أ كب أوف تي ويذ ميلك"
+      },
+      {
+        "ar": "هل العصير طبيعي؟",
+        "en": "Is the juice natural",
+        "ph": "إز ذا جوس ناتشورال"
+      },
+      {
+        "ar": "هل يمكنني الحصول على كوب إضافي؟",
+        "en": "Can I have an extra cup",
+        "ph": "كان آي هاف آن إكسترا كب"
+      },
+      {
+        "ar": "هل يمكنني الحصول على صحن إضافي؟",
+        "en": "Can I have an extra plate",
+        "ph": "كان آي هاف آن إكسترا بلييت"
+      },
+      {
+        "ar": "أريد بعض الملح والفلفل",
+        "en": "I want some salt and pepper",
+        "ph": "آي وانت سم سولت أند بيبر"
+      },
+      {
+        "ar": "شكرًا، كل شيء ممتاز",
+        "en": "Thank you, everything is excellent",
+        "ph": "ثانك يو، إفريثينق إز إكسلنت"
+      },
+      {
+        "ar": "الطعام لذيذ جدًا",
+        "en": "The food is very delicious",
+        "ph": "ذا فود إز فيري ديليشس"
+      },
+      {
+        "ar": "هل يمكنني الحصول على مزيد من الخبز؟",
+        "en": "Can I have more bread",
+        "ph": "كان آي هاف مور بريد"
+      },
+      {
+        "ar": "كم من الوقت سيستغرق؟",
+        "en": "How long will it take",
+        "ph": "هاو لونق ويل إت تيك"
+      },
+      {
+        "ar": "الطلب تأخر كثيرًا",
+        "en": "The order is very late",
+        "ph": "ذا أوردر إز فيري ليت"
+      },
+      {
+        "ar": "هل الطعام جاهز؟",
+        "en": "Is the food ready",
+        "ph": "إز ذا فود ريدي"
+      },
+      {
+        "ar": "أين دورات المياه؟",
+        "en": "Where is the restroom",
+        "ph": "وير إز ذا رسترووم"
+      },
+      {
+        "ar": "ما زلنا ننتظر الطعام",
+        "en": "We are still waiting for the food",
+        "ph": "وي آر ستِل ويتينق فور ذا فود"
+      },
+      {
+        "ar": "هل يمكن أخذ الطعام المتبقي؟",
+        "en": "Can I take the leftovers",
+        "ph": "كان آي تيك ذا ليفتأوفرز"
+      },
+      {
+        "ar": "أريد علبة لأخذ الطعام",
+        "en": "I want a box to take the food",
+        "ph": "آي وانت أ بوكس تو تيك ذا فود"
+      },
+      {
+        "ar": "أحببت الطعام كثيرًا",
+        "en": "I really liked the food",
+        "ph": "آي ريلي لايكت ذا فود"
+      },
+      {
+        "ar": "هل يمكنك تنظيف الطاولة؟",
+        "en": "Can you clean the table",
+        "ph": "كان يو كلين ذا تيبل"
+      },
+      {
+        "ar": "هل يمكنني الحصول على مناديل؟",
+        "en": "Can I have some napkins",
+        "ph": "كان آي هاف سم نابكنز"
+      },
+      {
+        "ar": "هل يمكنني الحصول على الحلوى الآن؟",
+        "en": "Can I have the dessert now",
+        "ph": "كان آي هاف ذا ديزرت ناو"
+      },
+      {
+        "ar": "ما نوع الحلوى المتوفرة؟",
+        "en": "What kind of desserts do you have",
+        "ph": "وات كايند أوف ديزرتس دو يو هاف"
+      },
+      {
+        "ar": "هل هذا حلو جدًا؟",
+        "en": "Is this very sweet",
+        "ph": "إز ذس فيري سويت"
+      },
+      {
+        "ar": "أريد قطعة من الكيك",
+        "en": "I want a piece of cake",
+        "ph": "آي وانت أ بيس أوف كيك"
+      },
+      {
+        "ar": "هل تقدمون آيس كريم؟",
+        "en": "Do you serve ice cream",
+        "ph": "دو يو سيرف آيس كريم"
+      },
+      {
+        "ar": "هل يمكنني الحصول على الفاتورة؟",
+        "en": "Can I have the bill",
+        "ph": "كان آي هاف ذا بل"
+      },
+      {
+        "ar": "أحضر لي الفاتورة من فضلك",
+        "en": "Bring me the bill, please",
+        "ph": "برنق مي ذا بل، بليز"
+      },
+      {
+        "ar": "هل أستطيع الدفع بالبطاقة؟",
+        "en": "Can I pay by card",
+        "ph": "كان آي باي باي كارد"
+      },
+      {
+        "ar": "أريد الدفع الآن",
+        "en": "I want to pay now",
+        "ph": "آي وانت تو باي ناو"
+      },
+      {
+        "ar": "هل تقبلون بطاقة فيزا؟",
+        "en": "Do you accept Visa card",
+        "ph": "دو يو أكسبت فيزا كارد"
+      },
+      {
+        "ar": "هل يمكنني الدفع نقدًا؟",
+        "en": "Can I pay with cash",
+        "ph": "كان آي باي ويذ كاش"
+      },
+      {
+        "ar": "هل يمكنني الدفع لاحقًا؟",
+        "en": "Can I pay later",
+        "ph": "كان آي باي ليتر"
+      },
+      {
+        "ar": "هل الخدمة مشمولة؟",
+        "en": "Is service included",
+        "ph": "إز سيرفس إنكلودد"
+      },
+      {
+        "ar": "أريد إيصالًا من فضلك",
+        "en": "I want a receipt, please",
+        "ph": "آي وانت أ ريسيت، بليز"
+      },
+      {
+        "ar": "هل تشمل الفاتورة الضريبة؟",
+        "en": "Does the bill include tax",
+        "ph": "دز ذا بل إنكلود تاكس"
+      },
+      {
+        "ar": "شكرًا على الخدمة الرائعة",
+        "en": "Thank you for the great service",
+        "ph": "ثانك يو فور ذا قريت سيرفس"
+      },
+      {
+        "ar": "سأعود لهذا المطعم",
+        "en": "I will come back to this restaurant",
+        "ph": "آي ويل كم باك تو ذس رستورانت"
+      },
+      {
+        "ar": "الخدمة كانت ممتازة",
+        "en": "The service was excellent",
+        "ph": "ذا سيرفس واز إكسلنت"
+      },
+      {
+        "ar": "النادل كان مهذبًا جدًا",
+        "en": "The waiter was very polite",
+        "ph": "ذا ويتر واز فيري بولايت"
+      },
+      {
+        "ar": "هل يمكنني التحدث إلى المدير؟",
+        "en": "Can I speak to the manager",
+        "ph": "كان آي سبيك تو ذا مانجر"
+      },
+      {
+        "ar": "كان هناك خطأ في طلبي",
+        "en": "There was a mistake in my order",
+        "ph": "ذير واز أ ميستيك إن ماي أوردر"
+      },
+      {
+        "ar": "الطعام لم يكن جيدًا",
+        "en": "The food was not good",
+        "ph": "ذا فود واز نوت قود"
+      },
+      {
+        "ar": "الطلب تأخر كثيرًا",
+        "en": "The order was very late",
+        "ph": "ذا أوردر واز فيري ليت"
+      },
+      {
+        "ar": "لدي شكوى",
+        "en": "I have a complaint",
+        "ph": "آي هاف أ كومپلينت"
+      },
+      {
+        "ar": "أرجو تحسين الخدمة",
+        "en": "Please improve the service",
+        "ph": "بليز إمبروف ذا سيرفس"
+      },
+      {
+        "ar": "هل تفتحون في الصباح؟",
+        "en": "Do you open in the morning",
+        "ph": "دو يو أوبن إن ذا مورنينق"
+      },
+      {
+        "ar": "ما ساعات العمل لديكم؟",
+        "en": "What are your working hours",
+        "ph": "وات آر يور ووركينق أورز"
+      },
+      {
+        "ar": "هل المطعم مزدحم الآن؟",
+        "en": "Is the restaurant busy now",
+        "ph": "إز ذا رستورانت بيزي ناو"
+      },
+      {
+        "ar": "هل تقدمون فطورًا؟",
+        "en": "Do you serve breakfast",
+        "ph": "دو يو سيرف بريكفست"
+      },
+      {
+        "ar": "هل يوجد مقاعد في الخارج؟",
+        "en": "Are there seats outside",
+        "ph": "آر ذير سيتس أوتسايد"
+      },
+      {
+        "ar": "هل تقدمون خدمة التوصيل؟",
+        "en": "Do you offer delivery service",
+        "ph": "دو يو أوفر ديليفري سيرفس"
+      },
+      {
+        "ar": "هل يمكنني الحجز مسبقًا؟",
+        "en": "Can I make a reservation",
+        "ph": "كان آي مييك أ ريزرفيشن"
+      },
+      {
+        "ar": "هل يوجد قسم للعائلات؟",
+        "en": "Is there a family section",
+        "ph": "إز ذير أ فامِلي سكشن"
+      },
+      {
+        "ar": "هل لديكم بوفيه؟",
+        "en": "Do you have a buffet",
+        "ph": "دو يو هاف أ بوفيه"
+      },
+      {
+        "ar": "هل تقدمون طعامًا بحريًا؟",
+        "en": "Do you serve seafood",
+        "ph": "دو يو سيرف سيفود"
+      },
+      {
+        "ar": "هل لديكم أطباق قليلة الدسم؟",
+        "en": "Do you have low-fat dishes",
+        "ph": "دو يو هاف لو-فات دشز"
+      },
+      {
+        "ar": "أريد طعامًا خفيفًا",
+        "en": "I want something light",
+        "ph": "آي وانت سمثينق لايت"
+      },
+      {
+        "ar": "أنا صائم",
+        "en": "I am fasting",
+        "ph": "آي آم فاستينق"
+      },
+      {
+        "ar": "أنا نباتي",
+        "en": "I am vegetarian",
+        "ph": "آي آم فيجيتيريان"
+      },
+      {
+        "ar": "هل يحتوي على سكر؟",
+        "en": "Does it contain sugar",
+        "ph": "دز إت كونتين شوقر"
+      },
+      {
+        "ar": "هل لديكم أطعمة خالية من الغلوتين؟",
+        "en": "Do you have gluten-free food",
+        "ph": "دو يو هاف قلوتن-فري فود"
+      },
+      {
+        "ar": "هل هذا يحتوي على دهون؟",
+        "en": "Does this have fat in it",
+        "ph": "دز ذس هاف فات إن إت"
+      },
+      {
+        "ar": "أعاني من السكري",
+        "en": "I have diabetes",
+        "ph": "آي هاف دايابيتس"
+      },
+      {
+        "ar": "هل الطعام صحي؟",
+        "en": "Is the food healthy",
+        "ph": "إز ذا فود هيلثي"
+      },
+      {
+        "ar": "أريد طعامًا بدون زيت",
+        "en": "I want food without oil",
+        "ph": "آي وانت فود ويذاوت أويل"
+      }
+    ]
+  },
+  {
+    "id": "work",
+    "title_ar": "العمل",
+    "title_en": "Work",
+    "items": [
+      {
+        "ar": "أحتاج إلى توقيعك هنا",
+        "en": "I need your signature here",
+        "ph": "آي نيد يور سكنتشر هير"
+      },
+      {
+        "ar": "كيف كان يومك؟",
+        "en": "How was your day",
+        "ph": "هاو واز يور دي"
+      },
+      {
+        "ar": "هل يمكنك مساعدتي؟",
+        "en": "Can you help me",
+        "ph": "كان يو هيلب مي"
+      },
+      {
+        "ar": "صباح الخير",
+        "en": "Good morning",
+        "ph": "قود مورنينق"
+      },
+      {
+        "ar": "هل يمكنك إرسال هذا بالبريد؟",
+        "en": "Can you send this by email",
+        "ph": "كان يو سند ذس باي إيميل"
+      },
+      {
+        "ar": "هل أنهيت المهمة؟",
+        "en": "Did you finish the task",
+        "ph": "دد يو فنش ذا تاسك"
+      },
+      {
+        "ar": "سأقوم بذلك الآن",
+        "en": "I will do it now",
+        "ph": "آي ويل دو إت ناو"
+      },
+      {
+        "ar": "أحتاج إلى مزيد من الوقت",
+        "en": "I need more time",
+        "ph": "آي نيد مور تايم"
+      },
+      {
+        "ar": "سأعود بعد قليل",
+        "en": "I will be back soon",
+        "ph": "آي ويل بي باك سون"
+      },
+      {
+        "ar": "هل يمكنك الانتظار قليلاً؟",
+        "en": "Can you wait a moment",
+        "ph": "كان يو ويت أ مومنت"
+      },
+      {
+        "ar": "الاجتماع في الساعة العاشرة",
+        "en": "The meeting is at ten o'clock",
+        "ph": "ذا ميتينق إز آت تن أوكلوك"
+      },
+      {
+        "ar": "أحتاج إلى إذن بالخروج",
+        "en": "I need a permission to leave",
+        "ph": "آي نيد أ برمشن تو ليف"
+      },
+      {
+        "ar": "أين قاعة الاجتماعات؟",
+        "en": "Where is the meeting room",
+        "ph": "وير إز ذا ميتينق روم"
+      },
+      {
+        "ar": "أين المدير؟",
+        "en": "Where is the manager",
+        "ph": "وير إز ذا مانجر"
+      },
+      {
+        "ar": "هل يمكننا الاجتماع الآن؟",
+        "en": "Can we have a meeting now",
+        "ph": "كان وي هاف أ ميتينق ناو"
+      },
+      {
+        "ar": "من فضلك جهز العرض التقديمي",
+        "en": "Please prepare the presentation",
+        "ph": "بليز بريبير ذا بريزنتيشن"
+      },
+      {
+        "ar": "العرض التقديمي جاهز",
+        "en": "The presentation is ready",
+        "ph": "ذا بريزنتيشن إز ريدي"
+      },
+      {
+        "ar": "سأتواصل معه لاحقًا",
+        "en": "I will contact him later",
+        "ph": "آي ويل كونتاكت هم ليتر"
+      },
+      {
+        "ar": "العميل ينتظر على الخط",
+        "en": "The client is on the line",
+        "ph": "ذا كلاينت إز أون ذا لاين"
+      },
+      {
+        "ar": "أرجو إرسال التقرير النهائي",
+        "en": "Please send the final report",
+        "ph": "بليز سند ذا فاينل ريبورت"
+      },
+      {
+        "ar": "هل استلمت بريدي الإلكتروني؟",
+        "en": "Did you receive my email",
+        "ph": "دد يو ريسيف ماي إيميل"
+      },
+      {
+        "ar": "نحتاج إلى تحديث البيانات",
+        "en": "We need to update the data",
+        "ph": "وي نيد تو أبديت ذا داتا"
+      },
+      {
+        "ar": "هل تعمل نهاية هذا الأسبوع؟",
+        "en": "Are you working this weekend",
+        "ph": "آر يو ووركينق ذس ويكند"
+      },
+      {
+        "ar": "هل يمكنك طباعة هذا؟",
+        "en": "Can you print this",
+        "ph": "كان يو برنت ذس"
+      },
+      {
+        "ar": "يرجى الرد في أسرع وقت",
+        "en": "Please reply as soon as possible",
+        "ph": "بليز ريبلاي أز سون أز باسبل"
+      },
+      {
+        "ar": "أحتاج إلى مساعدتك في هذا المشروع",
+        "en": "I need your help with this project",
+        "ph": "آي نيد يور هيلب ويذ ذس بروجكت"
+      },
+      {
+        "ar": "أحتاج إلى إذن من الإدارة",
+        "en": "I need permission from the management",
+        "ph": "آي نيد برمشن فروم ذا مانجمنت"
+      },
+      {
+        "ar": "هل يمكنك مراجعة هذا الملف؟",
+        "en": "Can you review this file",
+        "ph": "كان يو رفيو ذس فايل"
+      },
+      {
+        "ar": "هل تلقيت الرسالة؟",
+        "en": "Did you get the message",
+        "ph": "دد يو قت ذا مسج"
+      },
+      {
+        "ar": "أرسلت المستندات المطلوبة",
+        "en": "I have sent the required documents",
+        "ph": "آي هاف سنت ذا ركوايرد دوكيومنتس"
+      },
+      {
+        "ar": "كل شيء يسير حسب الخطة",
+        "en": "Everything is going according to the plan",
+        "ph": "إفريثينق إز قوينق أكوردينق تو ذا بلان"
+      },
+      {
+        "ar": "هل يمكنك ترتيب الاجتماع؟",
+        "en": "Can you arrange the meeting",
+        "ph": "كان يو أرينج ذا ميتينق"
+      },
+      {
+        "ar": "سأقوم بتحديثك لاحقًا",
+        "en": "I will update you later",
+        "ph": "آي ويل أبديت يو ليتر"
+      },
+      {
+        "ar": "هل يوجد شيء جديد؟",
+        "en": "Is there anything new",
+        "ph": "إز ذير إني ثينق نيو"
+      },
+      {
+        "ar": "نواجه بعض التأخير",
+        "en": "We are facing some delays",
+        "ph": "وي آر فيسينق سم ديليز"
+      },
+      {
+        "ar": "هذا خارج نطاق عملي",
+        "en": "This is outside my responsibilities",
+        "ph": "ذس إز آوتسايد ماي ريسبونسبيلتيز"
+      },
+      {
+        "ar": "أرجو إعلامي بأي تحديثات",
+        "en": "Please inform me of any updates",
+        "ph": "بليز إنفورم مي أوف إني أبديتس"
+      },
+      {
+        "ar": "الملف كبير جدًا",
+        "en": "The file is too large",
+        "ph": "ذا فايل إز تو لارج"
+      },
+      {
+        "ar": "من المسؤول عن هذا؟",
+        "en": "Who is responsible for this",
+        "ph": "هو إز ريسبونسبل فور ذس"
+      },
+      {
+        "ar": "هل يمكننا تغيير الموعد؟",
+        "en": "Can we reschedule the appointment",
+        "ph": "كان وي ريسكجول ذا أبوينتمنت"
+      },
+      {
+        "ar": "أحتاج نسخة مطبوعة",
+        "en": "I need a printed copy",
+        "ph": "آي نيد أ برنتد كوبي"
+      },
+      {
+        "ar": "البرنامج لا يعمل",
+        "en": "The software is not working",
+        "ph": "ذا سوفتوير إز نوت ووركينق"
+      },
+      {
+        "ar": "هل قمت بحفظ التغييرات؟",
+        "en": "Did you save the changes",
+        "ph": "دد يو سيف ذا تشينجز"
+      },
+      {
+        "ar": "لا أستطيع فتح الملف",
+        "en": "I cannot open the file",
+        "ph": "آي كانت أوبن ذا فايل"
+      },
+      {
+        "ar": "هل لديك نسخة احتياطية؟",
+        "en": "Do you have a backup",
+        "ph": "دو يو هاف أ باكأب"
+      },
+      {
+        "ar": "أحتاج موافقة المدير",
+        "en": "I need the manager's approval",
+        "ph": "آي نيد ذا مانجرز أبروفل"
+      },
+      {
+        "ar": "هل تم حل المشكلة؟",
+        "en": "Has the problem been solved",
+        "ph": "هاز ذا بروبلم بين سولفد"
+      },
+      {
+        "ar": "سأرسلها لك فورًا",
+        "en": "I will send it to you immediately",
+        "ph": "آي ويل سند إت تو يو إيميدياتلي"
+      },
+      {
+        "ar": "نحتاج إلى حل سريع",
+        "en": "We need a quick solution",
+        "ph": "وي نيد أ كويك سولوشن"
+      },
+      {
+        "ar": "شكرًا لتعاونك",
+        "en": "Thank you for your cooperation",
+        "ph": "ثانك يو فور يور كوأوبريشن"
+      }
+    ]
+  },
+  {
+    "id": "hospital",
+    "title_ar": "المستشفى",
+    "title_en": "Hospital",
+    "items": [
+      {
+        "ar": "أين يقع المستشفى؟",
+        "en": "Where is the hospital",
+        "ph": "وير إز ذا هوسبتل"
+      },
+      {
+        "ar": "هل يمكنني التحدث مع الطبيب؟",
+        "en": "Can I speak to the doctor",
+        "ph": "كان آي سبيك تو ذا دكتر"
+      },
+      {
+        "ar": "أنا مريض",
+        "en": "I am sick",
+        "ph": "آي آم سك"
+      },
+      {
+        "ar": "أحتاج إلى طبيب",
+        "en": "I need a doctor",
+        "ph": "آي نيد أ دكتر"
+      },
+      {
+        "ar": "أين غرفة الطوارئ؟",
+        "en": "Where is the emergency room",
+        "ph": "وير إز ذا إيمرجنسي روم"
+      },
+      {
+        "ar": "أشعر بألم في صدري",
+        "en": "I feel pain in my chest",
+        "ph": "آي فيل بين إن ماي تشيست"
+      },
+      {
+        "ar": "أحتاج إلى علاج عاجل",
+        "en": "I need urgent treatment",
+        "ph": "آي نيد أرجنت تريتمنت"
+      },
+      {
+        "ar": "أحتاج إلى مسكن للألم",
+        "en": "I need pain relief",
+        "ph": "آي نيد بين رليف"
+      },
+      {
+        "ar": "أين الصيدلية؟",
+        "en": "Where is the pharmacy",
+        "ph": "وير إز ذا فارمسي"
+      },
+      {
+        "ar": "هل لديك موعد اليوم؟",
+        "en": "Do you have an appointment today",
+        "ph": "دو يو هاف أن أبوينتمنت توداي"
+      },
+      {
+        "ar": "أشعر بالغثيان",
+        "en": "I feel nauseous",
+        "ph": "آي فيل نوشس"
+      },
+      {
+        "ar": "هل هناك طبيب مختص في الأطفال؟",
+        "en": "Is there a pediatrician",
+        "ph": "إز ذير أ بيدياتريشن"
+      },
+      {
+        "ar": "هل يمكنك مساعدتي؟",
+        "en": "Can you help me",
+        "ph": "كان يو هيلب مي"
+      },
+      {
+        "ar": "أحتاج إلى فحص دم",
+        "en": "I need a blood test",
+        "ph": "آي نيد أ بلد تست"
+      },
+      {
+        "ar": "أحتاج إلى عملية جراحية",
+        "en": "I need surgery",
+        "ph": "آي نيد سرجري"
+      },
+      {
+        "ar": "هل يوجد جهاز أشعة سينية هنا؟",
+        "en": "Is there an X-ray machine here",
+        "ph": "إز ذير أن إكس-راي مشين هير"
+      },
+      {
+        "ar": "هل يوجد أطباء متخصصون في العظام؟",
+        "en": "Are there orthopedic doctors",
+        "ph": "آر ذير أورثوبيدك دكترز"
+      },
+      {
+        "ar": "هل يوجد غرفة للراحة؟",
+        "en": "Is there a resting room",
+        "ph": "إز ذير أ رستينق روم"
+      },
+      {
+        "ar": "أنا بحاجة إلى دواء",
+        "en": "I need medicine",
+        "ph": "آي نيد مدسن"
+      },
+      {
+        "ar": "هل يمكنني أخذ موعد مع الطبيب غدًا؟",
+        "en": "Can I schedule an appointment with the doctor tomorrow",
+        "ph": "كان آي سكجول أن أبوينتمنت ويذ ذا دكتر تومورو"
+      },
+      {
+        "ar": "هل هناك غرفة خاصة؟",
+        "en": "Is there a private room",
+        "ph": "إز ذير أ برايفت روم"
+      },
+      {
+        "ar": "هل يمكنك فحص الضغط؟",
+        "en": "Can you check my blood pressure",
+        "ph": "كان يو تشك ماي بلد بريشر"
+      },
+      {
+        "ar": "أشعر بالدوار",
+        "en": "I feel dizzy",
+        "ph": "آي فيل دزي"
+      },
+      {
+        "ar": "أحتاج إلى ممرضة",
+        "en": "I need a nurse",
+        "ph": "آي نيد أ نرس"
+      },
+      {
+        "ar": "هل يمكنني أخذ الأدوية هنا؟",
+        "en": "Can I take the medicine here",
+        "ph": "كان آي تيك ذا مدسن هير"
+      },
+      {
+        "ar": "أحتاج إلى تنظيف الجروح",
+        "en": "I need a wound cleaning",
+        "ph": "آي نيد أ ووند كلينينق"
+      },
+      {
+        "ar": "هل لديك سجلات طبية؟",
+        "en": "Do you have medical records",
+        "ph": "دو يو هاف مدكال ركوردز"
+      },
+      {
+        "ar": "هل هناك طبيب أسنان؟",
+        "en": "Is there a dentist",
+        "ph": "إز ذير أ دينتست"
+      },
+      {
+        "ar": "أحتاج إلى تحليل دم",
+        "en": "I need a blood analysis",
+        "ph": "آي نيد أ بلد أناليسس"
+      },
+      {
+        "ar": "هل تتوفر الإقامة في المستشفى؟",
+        "en": "Is there accommodation in the hospital",
+        "ph": "إز ذير أكومودايشن إن ذا هوسبتل"
+      },
+      {
+        "ar": "هل يمكنني الحصول على تقارير طبية؟",
+        "en": "Can I get medical reports",
+        "ph": "كان آي قت مدكال ريبورتس"
+      },
+      {
+        "ar": "هل يمكنني الدخول لزيارة المريض؟",
+        "en": "Can I visit the patient",
+        "ph": "كان آي فزت ذا بيشنت"
+      },
+      {
+        "ar": "أشعر بألم في بطني",
+        "en": "I have pain in my stomach",
+        "ph": "آي هاف بين إن ماي ستوميك"
+      },
+      {
+        "ar": "هل أحتاج إلى حقنة؟",
+        "en": "Do I need an injection",
+        "ph": "دو آي نيد أن إنجكشن"
+      },
+      {
+        "ar": "أحتاج إلى الراحة لفترة",
+        "en": "I need to rest for a while",
+        "ph": "آي نيد تو رست فور أ وايل"
+      },
+      {
+        "ar": "هل توجد غرفة للطوارئ؟",
+        "en": "Is there an emergency room",
+        "ph": "إز ذير أن إيمرجنسي روم"
+      },
+      {
+        "ar": "هل يوجد طبيب في المستشفى الآن؟",
+        "en": "Is there a doctor available now",
+        "ph": "إز ذير أ دكتر أفيلبل ناو"
+      },
+      {
+        "ar": "أحتاج إلى جهاز قياس الحرارة",
+        "en": "I need a thermometer",
+        "ph": "آي نيد أ ثيرمومتر"
+      },
+      {
+        "ar": "أنا بحاجة إلى الأوكسجين",
+        "en": "I need oxygen",
+        "ph": "آي نيد أوكسجن"
+      },
+      {
+        "ar": "هل هناك شخص يتحدث العربية؟",
+        "en": "Is there someone who speaks Arabic",
+        "ph": "إز ذير سامون هو سبيكس آرابيك"
+      },
+      {
+        "ar": "هل يمكنني البقاء في غرفة الإنعاش؟",
+        "en": "Can I stay in the ICU",
+        "ph": "كان آي ستاي إن ذا آي سي يو"
+      },
+      {
+        "ar": "هل لديكم أدوية للأطفال؟",
+        "en": "Do you have medicine for children",
+        "ph": "دو يو هاف مدسن فور تشلدرن"
+      },
+      {
+        "ar": "أحتاج إلى فحص شامل",
+        "en": "I need a full check-up",
+        "ph": "آي نيد أ فل تشك-أب"
+      },
+      {
+        "ar": "هل يجب أن أرتدي هذه الملابس؟",
+        "en": "Do I need to wear these clothes",
+        "ph": "دو آي نيد تو وير ذيز كلوز"
+      },
+      {
+        "ar": "هل يوجد خدمات تأمين صحي؟",
+        "en": "Are there health insurance services",
+        "ph": "آر ذير هلث إنشورنس سيرفسز"
+      },
+      {
+        "ar": "أحتاج إلى مساعدتي في المشي",
+        "en": "I need help walking",
+        "ph": "آي نيد هيلب ووكينق"
+      },
+      {
+        "ar": "أحتاج إلى موعد للفحص",
+        "en": "I need an appointment for an examination",
+        "ph": "آي نيد أن أبوينتمنت فور أن إكزامنيشن"
+      },
+      {
+        "ar": "أشعر بتعب شديد",
+        "en": "I feel very tired",
+        "ph": "آي فيل فيري تايرد"
+      },
+      {
+        "ar": "هل يوجد وقت للطبيب؟",
+        "en": "Is there time for the doctor",
+        "ph": "إز ذير تايم فور ذا دكتر"
+      },
+      {
+        "ar": "أحتاج إلى رعاية طبية عاجلة",
+        "en": "I need emergency medical care",
+        "ph": "آي نيد إمرجنسي مدكال كير"
+      }
+    ]
+  },
+  {
+    "id": "hotels",
+    "title_ar": "الفنادق",
+    "title_en": "Hotels",
+    "items": [
+      {
+        "ar": "أين أقرب فندق؟",
+        "en": "Where is the nearest hotel",
+        "ph": "وير إز ذا نيرست هوتيل"
+      },
+      {
+        "ar": "أريد حجز غرفة",
+        "en": "I want to book a room",
+        "ph": "آي وانت تو بوك أ روم"
+      },
+      {
+        "ar": "أريد غرفة لشخص واحد",
+        "en": "I want a room for one person",
+        "ph": "آي وانت أ روم فور وان برسن"
+      },
+      {
+        "ar": "كم سعر الغرفة لليلة؟",
+        "en": "How much is the room per night",
+        "ph": "هاو ماتش إز ذا روم بر نايت"
+      },
+      {
+        "ar": "هل تشمل الغرفة الإفطار؟",
+        "en": "Does the room include breakfast",
+        "ph": "دز ذا روم إنكلود بريكفست"
+      },
+      {
+        "ar": "أريد غرفة لشخصين",
+        "en": "I want a room for two people",
+        "ph": "آي وانت أ روم فور تو بيبل"
+      },
+      {
+        "ar": "هل يوجد واي فاي في الغرفة؟",
+        "en": "Is there Wi-Fi in the room",
+        "ph": "إز ذير واي فاي إن ذا روم"
+      },
+      {
+        "ar": "هل يوجد تكييف؟",
+        "en": "Is there air conditioning",
+        "ph": "إز ذير إير كوندشنن"
+      },
+      {
+        "ar": "أريد سرير مزدوج",
+        "en": "I want a double bed",
+        "ph": "آي وانت أ دبل بيد"
+      },
+      {
+        "ar": "أريد سريرين منفصلين",
+        "en": "I want two separate beds",
+        "ph": "آي وانت تو سبرت بدز"
+      },
+      {
+        "ar": "أين الغرفة رقم 205؟",
+        "en": "Where is room number 205",
+        "ph": "وير إز روم نمبر تو أو فايف"
+      },
+      {
+        "ar": "متى وقت تسجيل الخروج؟",
+        "en": "What time is check-out",
+        "ph": "وت تايم إز تشك آوت"
+      },
+      {
+        "ar": "متى وقت تسجيل الدخول؟",
+        "en": "What time is check-in",
+        "ph": "وت تايم إز تشك إن"
+      },
+      {
+        "ar": "هل يوجد مصعد؟",
+        "en": "Is there an elevator",
+        "ph": "إز ذير آن إليفيتر"
+      },
+      {
+        "ar": "أريد تغيير الغرفة",
+        "en": "I want to change the room",
+        "ph": "آي وانت تو تشينج ذا روم"
+      },
+      {
+        "ar": "أين غرفة الغسيل؟",
+        "en": "Where is the laundry room",
+        "ph": "وير إز ذا لوندري روم"
+      },
+      {
+        "ar": "الماء لا يعمل",
+        "en": "The water is not working",
+        "ph": "ذا ووتر إز نوت ووركنق"
+      },
+      {
+        "ar": "الغرفة غير نظيفة",
+        "en": "The room is not clean",
+        "ph": "ذا روم إز نوت كلين"
+      },
+      {
+        "ar": "المكيف لا يبرد",
+        "en": "The AC is not cooling",
+        "ph": "ذا إيه سي إز نوت كولنق"
+      },
+      {
+        "ar": "هل لديكم خدمة تنظيف الغرف؟",
+        "en": "Do you have room service",
+        "ph": "دو يو هاف روم سرفس"
+      },
+      {
+        "ar": "أين المسبح؟",
+        "en": "Where is the swimming pool",
+        "ph": "وير إز ذا سويمنق بول"
+      },
+      {
+        "ar": "هل يوجد صالة رياضية؟",
+        "en": "Is there a gym",
+        "ph": "إز ذير أ جم"
+      },
+      {
+        "ar": "أريد منشفة إضافية",
+        "en": "I want an extra towel",
+        "ph": "آي وانت آن إكسترا تاول"
+      },
+      {
+        "ar": "أريد مكواة",
+        "en": "I want an iron",
+        "ph": "آي وانت آن آيرن"
+      },
+      {
+        "ar": "هل يوجد مطعم في الفندق؟",
+        "en": "Is there a restaurant in the hotel",
+        "ph": "إز ذير رستورانت إن ذا هوتيل"
+      },
+      {
+        "ar": "أريد إلغاء الحجز",
+        "en": "I want to cancel the booking",
+        "ph": "آي وانت تو كانسل ذا بوكنق"
+      },
+      {
+        "ar": "اتصلت بالاستقبال ولم يجب أحد",
+        "en": "I called reception but no one answered",
+        "ph": "آي كولد رسبشن بت نو وان أنسرد"
+      },
+      {
+        "ar": "المفتاح لا يعمل",
+        "en": "The key is not working",
+        "ph": "ذا كي إز نوت ووركنق"
+      },
+      {
+        "ar": "هل يمكنني تمديد إقامتي؟",
+        "en": "Can I extend my stay",
+        "ph": "كان آي إكستند ماي ستاي"
+      },
+      {
+        "ar": "كم تكلفة التمديد؟",
+        "en": "How much does it cost to extend",
+        "ph": "هاو ماتش دز إت كوست تو إكستند"
+      },
+      {
+        "ar": "هل سيتم خصم رسوم؟",
+        "en": "Will there be a charge",
+        "ph": "ويل ذير بي أ تشارج"
+      },
+      {
+        "ar": "أريد إيصالاً من فضلك",
+        "en": "I want a receipt, please",
+        "ph": "آي وانت أ ريسيت، بليز"
+      },
+      {
+        "ar": "هل يوجد موقف سيارات؟",
+        "en": "Is there parking",
+        "ph": "إز ذير باركنق"
+      },
+      {
+        "ar": "هل يمكنني الدفع نقدًا؟",
+        "en": "Can I pay in cash",
+        "ph": "كان آي باي إن كاش"
+      },
+      {
+        "ar": "هل تقبلون بطاقات ائتمان؟",
+        "en": "Do you accept credit cards",
+        "ph": "دو يو أكسبت كريدت كاردز"
+      },
+      {
+        "ar": "هل يمكنني ترك الحقائب هنا؟",
+        "en": "Can I leave the bags here",
+        "ph": "كان آي ليف ذا باقز هير"
+      },
+      {
+        "ar": "أين أضع أمتعتي؟",
+        "en": "Where can I put my luggage",
+        "ph": "وير كان آي بوت ماي لجج"
+      },
+      {
+        "ar": "هل يوجد خزنة في الغرفة؟",
+        "en": "Is there a safe in the room",
+        "ph": "إز ذير أ سيف إن ذا روم"
+      },
+      {
+        "ar": "هل الموقف مجاني؟",
+        "en": "Is the parking free",
+        "ph": "إز ذا باركنق فري"
+      },
+      {
+        "ar": "هل هذا السعر يشمل الضرائب؟",
+        "en": "Is the price inclusive of taxes",
+        "ph": "إز ذا برايس إنكلوسف أوف تاكسز"
+      },
+      {
+        "ar": "أين أقرب محل بقالة؟",
+        "en": "Where is the nearest grocery store",
+        "ph": "وير إز ذا نيرست قروسري ستور"
+      },
+      {
+        "ar": "هل يمكنني الحصول على خريطة؟",
+        "en": "Can I get a map",
+        "ph": "كان آي قت أ ماب"
+      },
+      {
+        "ar": "هل يمكنكم إيقاظي الساعة 7؟",
+        "en": "Can you wake me up at 7",
+        "ph": "كان يو ويك مي آب آت سڤن"
+      },
+      {
+        "ar": "أين أقرب صراف آلي؟",
+        "en": "Where is the nearest ATM",
+        "ph": "وير إز ذا نيرست آي تي إم"
+      },
+      {
+        "ar": "ما اسم موظف الاستقبال؟",
+        "en": "What's the receptionist's name",
+        "ph": "وتس ذا رسبشنستس نيم"
+      },
+      {
+        "ar": "أين مركز المدينة؟",
+        "en": "Where is the city center",
+        "ph": "وير إز ذا سيتي سنتر"
+      },
+      {
+        "ar": "كم تبعد محطة القطار؟",
+        "en": "How far is the train station",
+        "ph": "هاو فار إز ذا ترين ستيشن"
+      },
+      {
+        "ar": "شكرًا على حسن الاستضافة",
+        "en": "Thank you for the hospitality",
+        "ph": "ثانك يو فور ذا هوسبتالتي"
+      },
+      {
+        "ar": "هل الغرفة جاهزة؟",
+        "en": "Is the room ready",
+        "ph": "إز ذا روم ريدي"
+      },
+      {
+        "ar": "هل لديكم غرف متاحة الليلة؟",
+        "en": "Do you have rooms available tonight",
+        "ph": "دو يو هاف رومز أفيلبل تونايت"
+      }
+    ]
+  },
+  {
+    "id": "travel",
+    "title_ar": "السفر",
+    "title_en": "Travel",
+    "items": [
+      {
+        "ar": "أريد حجز تذكرة",
+        "en": "I want to book a ticket",
+        "ph": "آي وانت تو بوك أ تيكت"
+      },
+      {
+        "ar": "كم سعر التذكرة؟",
+        "en": "How much is the ticket",
+        "ph": "هاو ماتش إز ذا تيكت"
+      },
+      {
+        "ar": "أين المطار؟",
+        "en": "Where is the airport",
+        "ph": "وير إز ذا أيربورت"
+      },
+      {
+        "ar": "أحتاج الاتجاهات",
+        "en": "I need directions",
+        "ph": "آي نيد دايركشنز"
+      },
+      {
+        "ar": "متى تغادر الرحلة؟",
+        "en": "When does the flight leave",
+        "ph": "وين دز ذا فلايت ليف"
+      },
+      {
+        "ar": "أحتاج جواز سفر",
+        "en": "I need a passport",
+        "ph": "آي نيد أ باسبورت"
+      },
+      {
+        "ar": "أين الفندق؟",
+        "en": "Where is the hotel",
+        "ph": "وير إز ذا هوتيل"
+      },
+      {
+        "ar": "أنا لا أفهم",
+        "en": "I don't understand",
+        "ph": "آي دونت أندرستاند"
+      },
+      {
+        "ar": "هل هو قريب",
+        "en": "Is it close",
+        "ph": "إز إت كلوز"
+      },
+      {
+        "ar": "هل تتحدث الإنجليزية؟",
+        "en": "Do you speak English",
+        "ph": "دو يو سبيك إنقلش"
+      },
+      {
+        "ar": "أين دورة المياه؟",
+        "en": "Where is the bathroom",
+        "ph": "وير إز ذا باثروم"
+      },
+      {
+        "ar": "خذني إلى هذا العنوان",
+        "en": "Take me to this address",
+        "ph": "تيك مي تو ذس أدرس"
+      },
+      {
+        "ar": "كم الساعة؟",
+        "en": "What time is it",
+        "ph": "وت تايم إز إت"
+      },
+      {
+        "ar": "أحتاج سيارة أجرة",
+        "en": "I need a taxi",
+        "ph": "آي نيد أ تاكسي"
+      },
+      {
+        "ar": "كم المسافة إلى المطار؟",
+        "en": "How far is the airport",
+        "ph": "هاو فار إز ذا أيربورت"
+      },
+      {
+        "ar": "هل هذه الحقيبة معك؟",
+        "en": "Is this bag with you",
+        "ph": "إز ذس باق وذ يو"
+      },
+      {
+        "ar": "أين أقرب صراف آلي؟",
+        "en": "Where is the nearest ATM",
+        "ph": "وير إز ذا نيرست آي تي إم"
+      },
+      {
+        "ar": "أحتاج المساعدة",
+        "en": "I need help",
+        "ph": "آي نيد هيلب"
+      },
+      {
+        "ar": "كم يكلف هذا؟",
+        "en": "How much does this cost",
+        "ph": "هاو ماتش دز ذس كوست"
+      },
+      {
+        "ar": "هل تقبل بطاقة ائتمان؟",
+        "en": "Do you accept credit cards",
+        "ph": "دو يو أكسبت كريدت كاردز"
+      },
+      {
+        "ar": "هل يوجد واي فاي هنا؟",
+        "en": "Is there Wi-Fi here",
+        "ph": "إز ذير واي فاي هير"
+      },
+      {
+        "ar": "لا أتكلم الإنجليزية جيدًا",
+        "en": "I don't speak English well",
+        "ph": "آي دونت سبيك إنقلش ول"
+      },
+      {
+        "ar": "هل يمكنك التحدث ببطء؟",
+        "en": "Can you speak slowly",
+        "ph": "كان يو سبيك سلولي"
+      },
+      {
+        "ar": "أنا سائح",
+        "en": "I am a tourist",
+        "ph": "آي آم أ تورست"
+      },
+      {
+        "ar": "أين مركز المعلومات؟",
+        "en": "Where is the information center",
+        "ph": "وير إز ذي إنفرميشن سنتر"
+      },
+      {
+        "ar": "ما اسم هذه المدينة؟",
+        "en": "What is the name of this city",
+        "ph": "وت إز ذا نيم أوف ذس سيتي"
+      },
+      {
+        "ar": "أين يمكنني شراء شريحة جوال؟",
+        "en": "Where can I buy a SIM card",
+        "ph": "وير كان آي باي أ سم كارد"
+      },
+      {
+        "ar": "أنا جائع",
+        "en": "I am hungry",
+        "ph": "آي آم هنقري"
+      },
+      {
+        "ar": "أشعر بالتعب",
+        "en": "I feel tired",
+        "ph": "آي فيل تايرد"
+      },
+      {
+        "ar": "أنا عطشان",
+        "en": "I am thirsty",
+        "ph": "آي آم ثيرستي"
+      },
+      {
+        "ar": "أين المطعم؟",
+        "en": "Where is the restaurant",
+        "ph": "وير إز ذا رستورانت"
+      },
+      {
+        "ar": "قائمة الطعام من فضلك",
+        "en": "The menu, please",
+        "ph": "ذا منيو، بليز"
+      },
+      {
+        "ar": "هل هذا حلال؟",
+        "en": "Is this halal",
+        "ph": "إز ذس حلال"
+      },
+      {
+        "ar": "أريد هذا الطبق",
+        "en": "I want this dish",
+        "ph": "آي وانت ذس دش"
+      },
+      {
+        "ar": "الحساب من فضلك",
+        "en": "The bill, please",
+        "ph": "ذا بل، بليز"
+      },
+      {
+        "ar": "أريد شراء هدية",
+        "en": "I want to buy a gift",
+        "ph": "آي وانت تو باي أ قفت"
+      },
+      {
+        "ar": "هل لديكم خصومات؟",
+        "en": "Do you have discounts",
+        "ph": "دو يو هاف دسكاونتس"
+      },
+      {
+        "ar": "كم السعر النهائي؟",
+        "en": "What's the final price",
+        "ph": "وتس ذا فاينل برايس"
+      },
+      {
+        "ar": "أين المتجر؟",
+        "en": "Where is the shop",
+        "ph": "وير إز ذا شوب"
+      },
+      {
+        "ar": "أريد استرجاع هذا",
+        "en": "I want to return this",
+        "ph": "آي وانت تو ريترن ذس"
+      },
+      {
+        "ar": "أين محطة القطار؟",
+        "en": "Where is the train station",
+        "ph": "وير إز ذا ترين ستيشن"
+      },
+      {
+        "ar": "هل هذه الحافلة تذهب إلى...؟",
+        "en": "Does this bus go to",
+        "ph": "دز ذس بس قو تو"
+      },
+      {
+        "ar": "هل يوجد مقعد شاغر؟",
+        "en": "Is there a free seat",
+        "ph": "إز ذير أ فري سيت"
+      },
+      {
+        "ar": "متى يغادر القطار؟",
+        "en": "When does the train leave",
+        "ph": "وين دز ذا ترين ليف"
+      },
+      {
+        "ar": "كم تستغرق الرحلة؟",
+        "en": "How long does the trip take",
+        "ph": "هاو لونق دز ذا ترب تيك"
+      },
+      {
+        "ar": "أين السفارة؟",
+        "en": "Where is the embassy",
+        "ph": "وير إز ذا إمبسي"
+      },
+      {
+        "ar": "هذه أول مرة لي هنا",
+        "en": "This is my first time here",
+        "ph": "ذس إز ماي فرست تايم هير"
+      },
+      {
+        "ar": "فقدت جواز سفري",
+        "en": "I lost my passport",
+        "ph": "آي لوست ماي باسبورت"
+      },
+      {
+        "ar": "أنا في إجازة",
+        "en": "I am on vacation",
+        "ph": "آي آم أون فكيشن"
+      },
+      {
+        "ar": "شكرًا على المساعدة",
+        "en": "Thank you for the help",
+        "ph": "ثانك يو فور ذا هيلب"
+      }
+    ]
+  }
+]
